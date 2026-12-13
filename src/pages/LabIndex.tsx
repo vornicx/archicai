@@ -81,7 +81,7 @@ export default function LabIndex() {
             <p className="al-body">{en ? 'Persistent local memory for AI agents. Remember decisions across sessions, trace every recall and keep memory current.' : 'Memoria local y persistente para agentes de IA. Recupera decisiones entre sesiones, conserva su origen y mantén la memoria actualizada.'}</p>
             <div className="al-actions"><a className="al-btn al-btn-primary" href={en ? '/en/lab/midas/' : '/lab/midas/'} data-archic-intent="lab:midas">{en ? 'Explore Midas' : 'Explorar Midas'}</a></div>
           </div>
-          <a className="midas-index-stage" href={en ? '/en/lab/midas/' : '/lab/midas/'}><span className="md-wordmark">Midas<span>.</span></span><span>{en ? 'Memory that stays with you.' : 'Memoria que se queda contigo.'}</span><code>uv tool install "midas-memory[mcp,local]"</code></a>
+          <a className="midas-index-stage ap-midas-stage" href={en ? '/en/lab/midas/' : '/lab/midas/'}><span className="md-wordmark">Midas<span>.</span></span><span>{en ? 'Memory that stays with you.' : 'Memoria que se queda contigo.'}</span><code>uv tool install "midas-memory[mcp,local]"</code></a>
         </section>
 
         <section className="al-shell lab-product" aria-labelledby="lab-product-title">

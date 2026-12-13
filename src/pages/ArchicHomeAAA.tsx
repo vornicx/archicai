@@ -165,7 +165,7 @@ export default function ArchicHomeAAA() {
             <div className="al-hero-grid">
               <div className="al-hero-copy">
                 <p className="al-label"><span className="ap-label-dot" aria-hidden="true" />{c.hero.label}</p>
-                <h1 className="al-h1">{L === 'es' ? <>Diseñamos <em>lo que viene.</em></> : <>We design <em>what comes next.</em></>}</h1>
+                <h1 className="al-h1">{L === 'es' ? <>Diseñamos <span className="ap-accent">lo que viene.</span></> : <>We design <span className="ap-accent">what comes next.</span></>}</h1>
               </div>
               <div className="al-hero-rail">
                 <p className="al-lead">{c.hero.lead}</p>
@@ -174,7 +174,8 @@ export default function ArchicHomeAAA() {
                   <a className="al-link" href="#divisions" data-archic-intent="hero:divisions">{c.hero.secondary} <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
-              <p className="ap-hero-signature">{c.hero.statement}</p>
+              <p className="ap-hero-signature"><span className="ap-signature-line" aria-hidden="true" />{c.hero.statement}</p>
+              <div className="ap-hero-edition" aria-hidden="true"><span>ARCHIC / 2026</span><span>DESIGN · ENGINEERING</span></div>
             </div>
           </div>
         </section>
@@ -197,7 +198,7 @@ export default function ArchicHomeAAA() {
               {c.divisions.map(([no, name, description, action, slug]) => (
                 <a className="al-division" key={slug} href={p(L, slug)} data-archic-intent={`division:${slug}`}>
                   <span className="al-division-no">{no} / {slug === 'studio' ? 'STUDIO' : 'LAB'}</span>
-                  <div className={`ap-division-icon ap-icon-${slug}`} aria-hidden="true"><i /><i /><i /></div>
+                  <figure className="ap-division-image"><img src={`/media/art/${slug}.svg`} width={960} height={600} alt="" loading="lazy" decoding="async" /></figure>
                   <h2>{name}</h2>
                   <p>{description}</p>
                   <span className="al-division-action">{action} <span aria-hidden="true">→</span></span>
@@ -218,7 +219,7 @@ export default function ArchicHomeAAA() {
               <header className="ap-platform-head"><p className="al-label">{c.system.label}</p><h2 className="al-h2">{c.system.title}</h2><p className="al-body">{c.system.body}</p></header>
               {c.system.items.map(([name,label,headline,scope]) => (
                 <article className="ap-platform-row" id={'service-'+name.toLowerCase()} key={name}>
-                  <div className="ap-platform-intro"><div><p className="ap-product-name">Archic {name}</p><h3>{label}</h3><p>{headline}</p><p className="ap-platform-scope">{scope}</p></div><a className="al-link" href={p(L,name.toLowerCase())}>{c.system.more} <span aria-hidden="true">↗</span></a></div>
+                  <div className="ap-platform-intro"><div><p className="ap-product-name"><span aria-hidden="true">0{c.system.items.findIndex(item=>item[0]===name)+1} / </span>Archic {name}</p><h3>{label}</h3><p>{headline}</p><p className="ap-platform-scope">{scope}</p></div><a className="al-link" href={p(L,name.toLowerCase())}>{c.system.more} <span aria-hidden="true">↗</span></a></div>
                   <ProductShowcase lang={L} initialView={name.toLowerCase() as 'presence'|'control'|'business'} fixedView />
                 </article>
               ))}
@@ -266,13 +267,13 @@ export default function ArchicHomeAAA() {
             </div>
             <div className="al-lab-products">
             <a className="al-lab-product al-lab-midas" href={p(L, 'lab/midas')} data-archic-intent="lab:midas">
-              <div className="ap-lab-art ap-midas-art" aria-hidden="true"><i /><i /><i /><b>midas</b></div>
+              <div className="ap-lab-art ap-midas-art"><img src="/media/art/midas.svg" width={960} height={600} alt="" loading="lazy" decoding="async" /></div>
               <span>{L === 'es' ? 'Código abierto · MIT' : 'Open source · MIT'}</span><h3>Midas</h3>
               <p>{L === 'es' ? 'Memoria local y persistente para agentes de IA.' : 'Local, persistent memory for AI agents.'}</p>
               <span className="al-link">{L === 'es' ? 'Explorar Midas' : 'Explore Midas'} <span aria-hidden="true">→</span></span>
             </a>
             <a className="al-lab-product" href={weatherHref} data-archic-intent="lab:weather">
-              <div className="ap-lab-art ap-weather-art" aria-hidden="true"><i /><i /><i /><b>Weather</b></div>
+              <div className="ap-lab-art ap-weather-art"><img src="/media/sky/sky-wide-900.webp" width={900} height={563} alt="" loading="lazy" decoding="async" /><span aria-hidden="true">Weather <b>↗</b></span></div>
               <span>{c.lab.productStatus}</span><h3>Weather</h3><p>{c.lab.productBody}</p>
               <span className="al-link">{c.lab.product} <span aria-hidden="true">→</span></span>
             </a>
@@ -296,7 +297,7 @@ export default function ArchicHomeAAA() {
 
         <section className="al-close" id="audit" data-archic-view="audit">
           <div className="al-shell al-close-grid">
-            <div><p className="al-label">{c.close.label}</p><h2 className="al-h2">{L === 'es' ? <>Construyamos <em>lo siguiente.</em></> : <>Let’s build <em>what comes next.</em></>}</h2></div>
+            <div><p className="al-label">{c.close.label}</p><h2 className="al-h2">{L === 'es' ? <>Construyamos <span className="ap-accent">lo siguiente.</span></> : <>Let’s build <span className="ap-accent">what comes next.</span></>}</h2></div>
             <div>
               <p className="al-body">{c.close.body}</p>
               <div className="al-actions">
