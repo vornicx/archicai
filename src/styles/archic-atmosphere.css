@@ -1,0 +1,115 @@
+/* Archic atmosphere: original brand artwork, editorial grids and restrained product UI. */
+.al-site:not(.lw-root){--al-bg:#f8f8f7;--al-white:#fff;--al-ink:#151c26;--al-ink-2:#3d4653;--al-muted:#626b77;--al-line:#e4e6e8;--al-line-2:#dde0e4;--al-radius:8px;--al-radius-lg:10px;--al-shadow:0 3px 14px #18283a0a;--al-shell:min(1320px,calc(100vw - 2 * var(--al-gutter)))}
+.al-site.al-site:not(.lw-root) .as-header{height:56px;background:#ffffffed!important;border-bottom:1px solid #e3e5e8!important}
+.al-site.al-site:not(.lw-root) .as-header .as-brand img{width:102px}
+.al-site.al-site:not(.lw-root) .as-header .as-project-link{background:#202a38!important;border-radius:5px!important}
+.al-site.al-site:not(.lw-root) .as-header .as-project-link:hover{background:#174ebc!important}
+.al-site.al-site:not(.lw-root) .al-btn{border-radius:5px}
+.al-site.al-site:not(.lw-root) .al-btn-primary{background:#202a38}
+.al-site.al-site:not(.lw-root) .al-btn-primary:hover{background:#174ebc}
+.al-home-atmosphere .al-main{padding-top:56px}
+.al-home-atmosphere .al-hero{position:relative;background:#e6edf2 url('/media/archic-atmosphere.svg') center/cover no-repeat;padding:0;isolation:isolate;border-bottom:1px solid #e2e5e9}
+.al-home-atmosphere .al-hero .al-shell{border-inline:1px solid #ffffff72}
+.al-home-atmosphere .al-hero-grid{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;min-height:clamp(470px,76vh,760px);gap:0;padding:clamp(24px,4vw,60px);padding-top:100px;padding-bottom:clamp(36px,6vw,78px)}
+.al-home-atmosphere .al-hero-copy,.al-home-atmosphere .al-hero-rail{width:100%;max-width:780px;padding:0}
+.al-home-atmosphere .al-hero .al-label{border:1px solid #fff;background:#fffffff0;color:#315584;font-size:12px;padding:6px 9px;border-radius:4px;margin-bottom:16px}
+.al-home-atmosphere .al-hero .al-h1{max-width:100%;margin:0;font-size:clamp(48px,6.3vw,94px);line-height:1.04;font-weight:450;letter-spacing:-.06em;text-wrap:balance;color:#14202d}
+.al-home-atmosphere .al-hero .al-h1 em,.al-home-atmosphere .al-close .al-h2 em{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;letter-spacing:-.065em;color:inherit}
+.al-home-atmosphere .al-hero .al-lead{margin:18px 0 0;max-width:39ch;color:#394957;font-size:clamp(16px,1.45vw,20px);line-height:1.55;text-wrap:pretty}
+.al-home-atmosphere .al-hero .al-actions{justify-content:flex-start;gap:12px 20px;margin-top:24px}
+.al-home-atmosphere .ap-hero-signature{margin-top:42px;font-size:12px;color:#425668}
+.al-home-atmosphere .al-statement,.al-home-atmosphere .al-section{padding:0;background:#f8f8f7}
+.al-home-atmosphere .al-statement-grid{display:block;padding:clamp(40px,7vw,92px) clamp(24px,4vw,60px);border-inline:1px solid var(--al-line);border-top:0}
+.al-home-atmosphere .al-statement .al-label,.al-home-atmosphere .al-section-head .al-label,.al-home-atmosphere .ap-platform-head .al-label,.al-home-atmosphere .al-lab-band .al-label,.al-home-atmosphere .al-close .al-label,.ap-platform-nav>.al-label{display:table;background:#eaf0fa;color:#315584;padding:4px 8px;border-radius:4px;font-size:11px;letter-spacing:0;font-weight:500;line-height:1.4;margin-bottom:14px}
+.al-home-atmosphere .al-statement p.al-statement-text{font-size:clamp(30px,3.8vw,56px);font-weight:450;line-height:1.1;letter-spacing:-.045em;max-width:25ch}
+.al-home-atmosphere .al-statement-text b{font-weight:450;color:#69717e}
+.al-home-atmosphere .ap-overview{background:#f8f8f7}
+.al-home-atmosphere .ap-overview>.al-shell{border:1px solid var(--al-line)}
+.al-home-atmosphere .ap-facts{grid-template-columns:repeat(4,minmax(0,1fr));padding:0;border-bottom:1px solid var(--al-line);background:#f8f8f7}
+.al-home-atmosphere .ap-facts>div{align-items:flex-start;flex-direction:column;justify-content:center;gap:6px;padding:clamp(20px,3vw,36px);min-height:134px}
+.al-home-atmosphere .ap-facts strong{font-size:clamp(28px,3.6vw,48px);font-weight:450;color:#151c26;letter-spacing:-.045em}
+.al-home-atmosphere .ap-facts span{font-size:13px;color:#626b77}
+.al-home-atmosphere .al-divisions{margin:0;gap:0}
+.al-home-atmosphere.al-site .al-division{border:0;border-radius:0;box-shadow:none;background:#f8f8f7;padding:clamp(24px,4vw,54px);min-height:235px}
+.al-home-atmosphere.al-site .al-division+.al-division{border-left:1px solid var(--al-line)}
+.al-home-atmosphere.al-site .al-division:hover{background:#fff;box-shadow:inset 0 -2px #174ebc}
+.al-home-atmosphere .al-division h2{font-weight:500}
+.al-home-atmosphere .ap-division-icon{top:26px;right:26px;background:#f0f3f7;border-radius:6px}
+.al-home-atmosphere .ap-platform-layout{display:grid;grid-template-columns:minmax(155px,.8fr) minmax(0,3.2fr);border-inline:1px solid var(--al-line);border-bottom:1px solid var(--al-line)}
+.ap-platform-nav{align-self:start;position:sticky;top:76px;padding:clamp(24px,3.5vw,46px) clamp(14px,2.4vw,32px)}
+.ap-platform-nav nav{display:grid;gap:4px}
+.ap-platform-nav nav a{padding:9px 8px;border-left:2px solid #dfe3e9;color:#626b77;font-size:13px;line-height:1.4;min-height:44px;display:flex;align-items:center}
+.ap-platform-nav nav a:hover,.ap-platform-nav nav a:focus-visible{border-left-color:#174ebc;color:#174ebc;background:#eef2f8}
+.ap-platform-content{min-width:0;border-left:1px solid var(--al-line)}
+.ap-platform-head,.ap-platform-row{padding:clamp(28px,4.2vw,58px);border-bottom:1px solid var(--al-line);scroll-margin-top:70px}
+.ap-platform-row:last-child{border-bottom:0}
+.ap-platform-head .al-body{margin-top:12px;max-width:52ch}
+.ap-platform-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px}
+.ap-platform-intro>div{min-width:0}
+.ap-product-name{font-size:11px;letter-spacing:.02em;color:#315584;margin-bottom:8px!important}
+.ap-platform-intro h3{font-size:clamp(23px,2.5vw,36px);font-weight:500;letter-spacing:-.035em;line-height:1.15}
+.ap-platform-intro p:not(.ap-product-name){font-size:15px;line-height:1.5;color:#535d69;margin-top:7px;max-width:52ch}
+.ap-platform-intro .ap-platform-scope{font-size:12px!important;color:#626b77!important}
+.ap-platform-intro>a{flex-shrink:0;font-size:13px!important}
+.al-home-atmosphere .ap-showcase-fixed{margin:0;padding:0;background:#fff;border:1px solid #e0e3e7;border-radius:8px;box-shadow:none;backdrop-filter:none;width:100%;max-width:none;overflow:hidden}
+.al-home-atmosphere .ap-showcase-fixed .ap-showcase-toolbar{padding:10px 14px;margin:0;border-bottom:1px solid #e4e6e8}
+.al-home-atmosphere .ap-showcase-fixed .ap-window{border:0;border-radius:0;box-shadow:none}
+.al-home-atmosphere .ap-showcase-fixed .ap-window-top{display:none}
+.al-home-atmosphere .ap-showcase-fixed .ap-app{min-height:275px}
+.al-home-atmosphere .ap-showcase-fixed .ap-web-preview{background:#edf1f4 url('/media/archic-atmosphere.svg') center/cover no-repeat;min-height:275px}
+.al-home-atmosphere .ap-showcase-fixed .ap-flow{background:#fff;min-height:275px}
+.al-home-atmosphere .ap-kpis>div,.al-home-atmosphere .ap-chart,.al-home-atmosphere .ap-tasklist{border-radius:5px}
+.al-home-atmosphere .ap-sidebar{background:#f8f8f7}
+.al-home-atmosphere .al-section:not(.ap-platform)>.al-shell{padding:clamp(40px,6vw,84px) clamp(24px,4vw,60px);border-inline:1px solid var(--al-line);border-bottom:1px solid var(--al-line)}
+.al-home-atmosphere .al-h2{font-weight:450;letter-spacing:-.045em;line-height:1.12}
+.al-home-atmosphere .al-section-head{margin-bottom:30px}
+.al-home-atmosphere .al-pricing-grid{gap:0;border:1px solid var(--al-line);background:#fff}
+.al-home-atmosphere.al-site .al-price-card{border:0;border-radius:0;background:#fff}
+.al-home-atmosphere.al-site .al-price-card+.al-price-card{border-left:1px solid var(--al-line)}
+.al-home-atmosphere .al-work-grid{display:block}
+.al-home-atmosphere .al-work:nth-child(1){display:block}
+.al-home-atmosphere .al-work:nth-child(1) a{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:stretch;border:1px solid var(--al-line);border-radius:0;background:#fff}
+.al-home-atmosphere .al-work:nth-child(1) .al-work-media{grid-column:2;grid-row:1;border:0;border-radius:0;aspect-ratio:4/3}
+.al-home-atmosphere .al-work:nth-child(1) .al-work-meta{grid-column:1;grid-row:1;align-content:center;padding:clamp(24px,4vw,50px);margin:0}
+.al-home-atmosphere .al-work-meta h3{font-weight:500;font-size:clamp(26px,3vw,42px)}
+.al-home-atmosphere .al-lab-band{padding-top:0;border-top:0}
+.al-home-atmosphere .al-lab-products{gap:0;border:1px solid var(--al-line)}
+.al-home-atmosphere.al-site .al-lab-products .al-lab-product{padding:20px;border:0;border-radius:0;background:#fff}
+.al-home-atmosphere.al-site .al-lab-products .al-lab-product+.al-lab-product{border-left:1px solid var(--al-line)}
+.al-home-atmosphere .ap-lab-art{border-radius:5px}
+.al-home-atmosphere .al-steps{gap:0}
+.al-home-atmosphere .al-steps li{padding:20px 14px;border-bottom:1px solid var(--al-line)}
+.al-home-atmosphere .al-steps li+li{border-left:1px solid var(--al-line)}
+.al-home-atmosphere .al-close{background:#e6edf2 url('/media/archic-atmosphere.svg') center/cover no-repeat;color:#151c26;padding:clamp(66px,10vw,128px) 0}
+.al-home-atmosphere .al-close-grid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.al-home-atmosphere .al-close .al-label{margin-inline:auto}
+.al-home-atmosphere .al-close .al-h2{color:#151c26;font-size:clamp(38px,5.6vw,76px)}
+.al-home-atmosphere .al-close .al-body{color:#394957;margin:6px auto 0;max-width:48ch}
+.al-home-atmosphere .al-close .al-actions{justify-content:center;margin-top:24px}
+.al-home-atmosphere.al-site .al-close .al-link{color:#174ebc}
+.al-home-atmosphere .al-message-links--close{justify-content:center;color:#394957}
+.al-home-atmosphere .al-message-links--close a{color:#174ebc!important}
+/* Carry the visual grammar through the remaining public routes; leave actual weather app theme intact. */
+.al-route-light.al-site :is(.ar-hero,.ar-contact-intro,.as-seo-hero,.as-editorial-hero,.axp-hero){background:#e6edf2 url('/media/archic-atmosphere.svg') center/cover no-repeat!important}
+.al-route-light.al-site :is(.ar-hero-copy,.ar-contact-title,.as-seo-hero,.as-editorial-hero,.axp-hero) h1{font-weight:450!important;letter-spacing:-.05em!important}
+.al-route-light.al-site :is(.ar-hero-copy,.ar-contact-title,.as-seo-hero,.as-editorial-hero,.axp-hero) h1 :is(span,em){color:#344b6b!important;-webkit-text-fill-color:#344b6b!important}
+.al-route-light.al-site :is(.ar-hero .ar-kicker,.ar-contact-intro .ar-kicker,.as-seo-hero .as-seo-layer,.as-editorial-hero .as-seo-layer,.axp-hero .axp-kicker){border-radius:4px;background:#fffffff0}
+.al-route-light.al-site :is(.ar-hero-actions>a:first-child,.ar-next-primary,.as-btn.as-btn-metal,.axp-next>a,.sx-btn-solid){border-radius:5px!important;background:#202a38!important}
+.al-route-light.al-site :is(.ar-hero-actions>a:first-child,.ar-next-primary,.as-btn.as-btn-metal,.axp-next>a,.sx-btn-solid):hover{background:#174ebc!important}
+.al-route-light.al-site :is(.ar-outcomes,.ar-fit-grid,.ar-contact-diagnosis,.ar-system-map-grid,.ar-capability-list){gap:0;border:1px solid var(--al-line)}
+.al-route-light.al-site :is(.ar-outcomes article,.ar-fit-grid>div,.ar-contact-diagnosis article,.ar-system-map-grid a,.ar-capability-list article){border:1px solid var(--al-line)!important;border-radius:0;box-shadow:none;background:#f8f8f7}
+.al-route-light.al-site :is(.ar-presence-proof>a>div,.ar-control-preview,.as-guide-card,.ar-standard,.ar-business-proof,.as-editorial-callout,.ar-contact-form){border-radius:8px!important;box-shadow:none}
+.al-route-light.al-site .ar-product-preview .ap-showcase{border-radius:8px;box-shadow:none;background:#ffffffd9}
+.al-route-light.al-site .ar-product-preview .ap-window{border-radius:5px}
+.al-route-light.al-site :is(.ar-role,.ar-fit,.as-seo-light,.axp-proof-section){background:#f8f8f7!important}
+.lab-root.al-site .lab-head{background:#e6edf2 url('/media/archic-atmosphere.svg') center/cover no-repeat;border-radius:8px}
+.lab-root.al-site .lab-h1{font-weight:450}
+.lab-root.al-site .lab-product{border-radius:8px;box-shadow:none}
+.md-root.al-site .md-hero{background:#e6edf2 url('/media/archic-atmosphere.svg') center/cover no-repeat}
+.md-root.al-site .md-hero h1{font-weight:450}
+.md-root.al-site .md-terminal{border-radius:8px;box-shadow:0 8px 24px #172a4220}
+.md-root.al-site .md-feature-grid{gap:0;border:1px solid var(--al-line)}
+.md-root.al-site .md-feature-grid article{border-radius:0;box-shadow:none}
+.al-site.al-site:not(.lw-root) .as-footer{background:#fff}
+@media(max-width:900px){.al-home-atmosphere .ap-platform-layout{grid-template-columns:1fr}.ap-platform-nav{position:static;padding:16px 24px;border-bottom:1px solid var(--al-line)}.ap-platform-nav nav{display:flex;flex-wrap:wrap;gap:5px 12px}.ap-platform-content{border-left:0}.ap-platform-nav>.al-label{margin-bottom:6px}.ap-platform-nav nav a{border:0;min-height:44px;padding:6px}.al-home-atmosphere .al-steps li+li{border-left:0}.al-home-atmosphere .al-work:nth-child(1) a{grid-template-columns:1fr}.al-home-atmosphere .al-work:nth-child(1) .al-work-media{grid-column:1;grid-row:1;aspect-ratio:16/10}.al-home-atmosphere .al-work:nth-child(1) .al-work-meta{grid-column:1;grid-row:2}.al-home-atmosphere.al-site .al-price-card+.al-price-card{border-left:0;border-top:1px solid var(--al-line)}}
+@media(max-width:640px){.al-home-atmosphere .al-main{padding-top:56px}.al-home-atmosphere .al-hero-grid{min-height:clamp(420px,68vh,620px);padding:64px 14px 28px}.al-home-atmosphere .al-hero .al-h1{font-size:clamp(38px,10vw,56px)}.al-home-atmosphere .al-hero .al-actions{gap:8px 14px}.al-home-atmosphere .ap-hero-signature{margin-top:25px}.al-home-atmosphere .ap-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.al-home-atmosphere .ap-facts>div{min-height:106px;align-items:flex-start;text-align:left;padding:16px}.al-home-atmosphere .ap-facts>div:nth-child(3){border-left:0}.al-home-atmosphere .ap-facts>div:nth-child(n+3){border-top:1px solid var(--al-line)}.al-home-atmosphere.al-site .al-division+.al-division,.al-home-atmosphere.al-site .al-lab-products .al-lab-product+.al-lab-product{border-left:0;border-top:1px solid var(--al-line)}.al-home-atmosphere .al-statement-grid,.al-home-atmosphere .al-section:not(.ap-platform)>.al-shell{padding:34px 16px}.ap-platform-row,.ap-platform-head{padding:24px 12px}.ap-platform-intro{display:block}.ap-platform-intro>a{margin-top:6px}.al-home-atmosphere .ap-showcase-fixed .ap-preview-label{display:flex}.al-home-atmosphere .ap-showcase-fixed .ap-app{min-height:0}.al-home-atmosphere .ap-showcase-fixed .ap-web-preview,.al-home-atmosphere .ap-showcase-fixed .ap-flow{min-height:220px}.al-home-atmosphere .al-steps li{padding-inline:0}.al-home-atmosphere .al-close{padding-inline:8px}}

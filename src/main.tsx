@@ -39,6 +39,7 @@ import './styles/archic-light.css'
 import './styles/archic-light-routes.css'
 import App from './App'
 import './styles/archic-product-system.css'
+import './styles/archic-atmosphere.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

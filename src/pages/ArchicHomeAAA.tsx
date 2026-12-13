@@ -129,7 +129,7 @@ export default function ArchicHomeAAA() {
   const weatherHref = p(L, 'lab/weather')
 
   return (
-    <div className="al-site al-home-product" data-quality-standard="aaa-design-light-blue-v4">
+    <div className="al-site al-home-product al-home-atmosphere" data-quality-standard="aaa-design-light-blue-v4">
       <Helmet htmlAttributes={{ lang: L }}>
         <title>{seo.title}</title>
         <meta name="description" content={seo.description} />
@@ -165,7 +165,7 @@ export default function ArchicHomeAAA() {
             <div className="al-hero-grid">
               <div className="al-hero-copy">
                 <p className="al-label"><span className="ap-label-dot" aria-hidden="true" />{c.hero.label}</p>
-                <h1 className="al-h1">{L === 'es' ? <>Diseñamos <span>lo que viene.</span></> : <>We design <span>what comes next.</span></>}</h1>
+                <h1 className="al-h1">{L === 'es' ? <>Diseñamos <em>lo que viene.</em></> : <>We design <em>what comes next.</em></>}</h1>
               </div>
               <div className="al-hero-rail">
                 <p className="al-lead">{c.hero.lead}</p>
@@ -174,9 +174,21 @@ export default function ArchicHomeAAA() {
                   <a className="al-link" href="#divisions" data-archic-intent="hero:divisions">{c.hero.secondary} <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
-              <ProductShowcase lang={L} />
+              <p className="ap-hero-signature">{c.hero.statement}</p>
             </div>
+          </div>
+        </section>
+
+        <section className="al-statement" aria-labelledby="al-statement-label">
+          <div className="al-shell al-statement-grid">
+            <p className="al-label" id="al-statement-label">{c.statementLabel}</p>
+            <p className="al-statement-text">{c.statementText[0]} <b>{c.statementText[1]}</b></p>
+          </div>
+        </section>
+
+        <section className="ap-overview" aria-label={L === 'es' ? 'Archic en cifras' : 'Archic at a glance'}><div className="al-shell">
             <div className="ap-facts">
+              <div><strong>03</strong><span>{L === 'es' ? 'Áreas de servicio' : 'Service areas'}</span></div>
               <div><strong>02</strong><span>{L === 'es' ? 'Divisiones' : 'Divisions'}</span></div>
               <div><strong>349 €</strong><span>{L === 'es' ? 'Webs · + IVA' : 'Websites · + VAT'}</span></div>
               <div><strong>02</strong><span>{L === 'es' ? 'Productos de Lab' : 'Lab products'}</span></div>
@@ -192,13 +204,25 @@ export default function ArchicHomeAAA() {
                 </a>
               ))}
             </nav>
-          </div>
-        </section>
+          </div></section>
 
-        <section className="al-statement" aria-labelledby="al-statement-label">
-          <div className="al-shell al-statement-grid">
-            <p className="al-label" id="al-statement-label">{c.statementLabel}</p>
-            <p className="al-statement-text">{c.statementText[0]} <b>{c.statementText[1]}</b></p>
+        <section className="al-section ap-platform" id="system" data-archic-view="system">
+          <div className="al-shell ap-platform-layout">
+            <aside className="ap-platform-nav">
+              <p className="al-label">{L === 'es' ? 'Plataforma' : 'Platform'}</p>
+              <nav aria-label={L === 'es' ? 'Servicios de Archic' : 'Archic services'}>
+                {c.system.items.map(([name,label]) => <a href={'#service-'+name.toLowerCase()} key={name}>{label}</a>)}
+              </nav>
+            </aside>
+            <div className="ap-platform-content">
+              <header className="ap-platform-head"><p className="al-label">{c.system.label}</p><h2 className="al-h2">{c.system.title}</h2><p className="al-body">{c.system.body}</p></header>
+              {c.system.items.map(([name,label,headline,scope]) => (
+                <article className="ap-platform-row" id={'service-'+name.toLowerCase()} key={name}>
+                  <div className="ap-platform-intro"><div><p className="ap-product-name">Archic {name}</p><h3>{label}</h3><p>{headline}</p><p className="ap-platform-scope">{scope}</p></div><a className="al-link" href={p(L,name.toLowerCase())}>{c.system.more} <span aria-hidden="true">↗</span></a></div>
+                  <ProductShowcase lang={L} initialView={name.toLowerCase() as 'presence'|'control'|'business'} fixedView />
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -227,26 +251,6 @@ export default function ArchicHomeAAA() {
                 </li>
               ))}
             </ol>
-          </div>
-        </section>
-
-        <section className="al-section" id="system" data-archic-view="system">
-          <div className="al-shell">
-            <header className="al-section-head">
-              <div><p className="al-label">{c.system.label}</p><h2 className="al-h2">{c.system.title}</h2></div>
-              <p className="al-body">{c.system.body}</p>
-            </header>
-            <div className="al-services">
-              {c.system.items.map(([name, label, headline, scope], i) => (
-                <article className="al-service" key={name}>
-                  <span>0{i + 1}</span>
-                  <div className={`ap-service-visual ap-service-${name.toLowerCase()}`} aria-hidden="true"><i /><i /><i /><i /></div>
-                  <h3>{label}<small>Archic {name}</small></h3>
-                  <div><p>{headline}</p><p>{scope}</p></div>
-                  <a className="al-link" href={p(L, name.toLowerCase())}>{c.system.more} <span aria-hidden="true">→</span></a>
-                </article>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -292,7 +296,7 @@ export default function ArchicHomeAAA() {
 
         <section className="al-close" id="audit" data-archic-view="audit">
           <div className="al-shell al-close-grid">
-            <div><p className="al-label">{c.close.label}</p><h2 className="al-h2">{c.close.title}</h2></div>
+            <div><p className="al-label">{c.close.label}</p><h2 className="al-h2">{L === 'es' ? <>Construyamos <em>lo siguiente.</em></> : <>Let’s build <em>what comes next.</em></>}</h2></div>
             <div>
               <p className="al-body">{c.close.body}</p>
               <div className="al-actions">
