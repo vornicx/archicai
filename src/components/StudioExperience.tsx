@@ -3,7 +3,7 @@ import { captureAttribution, recordIntent } from '../analytics/leadAttribution'
 
 export default function StudioExperience() {
   useEffect(() => {
-    const root = document.querySelector<HTMLElement>('.as-site')
+    const root = document.querySelector<HTMLElement>('.al-site, .as-site')
     if (!root) return
 
     captureAttribution()

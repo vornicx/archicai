@@ -4,7 +4,7 @@ import StudioHeader from '../components/StudioHeader'
 import StudioFooter from '../components/StudioFooter'
 import StudioContact from '../components/StudioContact'
 import StudioExperience from '../components/StudioExperience'
-import ArchicProductObject from '../components/ArchicProductObject'
+import ProductShowcase from '../components/ProductShowcase'
 import { useLang } from '../i18n/LanguageContext'
 import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY, CONTACT_WHATSAPP_URL, CONTACT_MESSAGE_URL } from '../config/contact'
 import '../styles/archic-routes-2026.css'
@@ -457,7 +457,7 @@ export default function ArchicSitePage({ page }: { page: ArchicPageKey }) {
                 <a href="#capabilities" data-archic-intent={`${page}:capabilities`}>{es ? 'Ver qué construimos' : 'See what we build'}<Arrow /></a>
               </div>
             </div>
-            <div className="ar-hero-object"><ArchicProductObject page={page} /></div>
+            <div className="ar-hero-object ar-product-preview"><ProductShowcase key={page} lang={currentLang} initialView={page === 'studio' ? 'control' : page} /></div>
           </div>
           <div className="ar-layer-index"><div className="ar-shell"><span>{pageIndex}</span><strong>{page.toUpperCase()}</strong><i /><small>ARCHIC / DIGITAL SYSTEM</small></div></div>
         </section>

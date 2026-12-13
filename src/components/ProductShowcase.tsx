@@ -7,8 +7,8 @@ const labels = {
   es: { presence: 'Webs', control: 'Software', business: 'Integraciones', preview: 'Vista conceptual', workspace: 'Espacio de trabajo', overview: 'Resumen', projects: 'Proyectos', activity: 'Actividad', website: 'Sitio web', ready: 'Diseño adaptable', operations: 'Operaciones', pipeline: 'Flujo de datos', input: 'Fuentes', process: 'Procesamiento', output: 'Destinos', example: 'Datos de ejemplo', tasks: 'Tareas', completed: 'Completadas', pending: 'Pendientes', heading: 'Tu negocio, online.', explore: 'Explorar', description: 'Una experiencia digital hecha a medida.', rows: ['Diseño de interfaz','Integración de datos','Revisión de calidad'] },
   en: { presence: 'Websites', control: 'Software', business: 'Integrations', preview: 'Concept preview', workspace: 'Workspace', overview: 'Overview', projects: 'Projects', activity: 'Activity', website: 'Website', ready: 'Responsive design', operations: 'Operations', pipeline: 'Data flow', input: 'Sources', process: 'Processing', output: 'Destinations', example: 'Sample data', tasks: 'Tasks', completed: 'Completed', pending: 'Pending', heading: 'Your business, online.', explore: 'Explore', description: 'A digital experience built around you.', rows: ['Interface design','Data integration','Quality review'] },
 }
-export default function ProductShowcase({lang}: {lang: Lang}) {
-  const [view,setView] = useState<View>('control')
+export default function ProductShowcase({lang, initialView = 'control'}: {lang: Lang; initialView?: View}) {
+  const [view,setView] = useState<View>(initialView)
   const c = labels[lang]
   return (
     <div className="ap-showcase">

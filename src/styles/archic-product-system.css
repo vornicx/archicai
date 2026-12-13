@@ -1,0 +1,96 @@
+/* Archic product system — shared public routes, aligned with the product-led home.
+   Preserve interactive product internals, document semantics and dark weather contrast. */
+.al-site:not(.lw-root){--al-blue:#174ebc;--al-blue-hover:#123e9a;--al-blue-ink:#123b82;--al-blue-soft:#eaf1ff;--al-bg:#fafbfe;--al-white:#fff;--al-ink:#101828;--al-ink-2:#344054;--al-muted:#596579;--al-line:#e4e9f1;--al-line-2:#dce3ed;--al-radius:12px;--al-radius-lg:16px;--al-shadow:0 12px 32px #2446780d}
+.al-site.al-site:not(.lw-root) .as-header{background:#ffffffef!important;border-bottom:1px solid #e6ebf3!important;box-shadow:none}
+.al-site.al-site:not(.lw-root) .as-project-link{border-radius:8px!important;background:#174ebc!important}
+.al-site.al-site:not(.lw-root) .as-project-link:hover{background:#123e9a!important}
+.al-site.al-site:not(.lw-root) .as-desktop-nav a{border-radius:7px}
+.al-site.al-site:not(.lw-root) .as-desktop-nav a:hover{background:#edf3ff;color:#174ebc}
+.al-site.al-site:not(.lw-root) .as-footer{background:#f8faff;border-color:#e4e9f1}
+.al-site.al-site:not(.lw-root) .al-btn{border-radius:8px}
+.al-route-light.al-site :is(.ar-hero,.ar-contact-intro,.as-seo-hero,.as-editorial-hero,.axp-hero){background:radial-gradient(ellipse at 75% 64%,#e0eaff 0%,#f0f5ff 38%,#fafbfe 78%)!important;border-bottom:1px solid #e4e9f1}
+.al-route-light.al-site :is(.ar-hero-copy,.ar-contact-title,.as-seo-hero,.as-editorial-hero,.as-article-head,.axp-hero) h1{font-weight:600!important;letter-spacing:-.06em!important;line-height:1.04!important;font-size:clamp(42px,5.4vw,82px)!important;text-wrap:balance}
+.al-route-light.al-site :is(.ar-hero-copy,.ar-contact-title,.as-seo-hero,.as-editorial-hero,.axp-hero) h1 :is(span,em){color:#174ebc!important;-webkit-text-fill-color:#174ebc!important;font-style:normal!important}
+.al-route-light.al-site .ar-hero-grid{padding-block:clamp(104px,12vw,154px) clamp(36px,5vw,70px);gap:clamp(24px,4vw,60px);align-items:center}
+.al-route-light.al-site :is(.ar-contact-intro,.as-seo-hero,.as-editorial-hero,.axp-hero){padding-top:clamp(104px,12vw,154px);padding-bottom:clamp(44px,6vw,82px)}
+.al-route-light.al-site :is(.ar-hero-copy>p:last-of-type,.ar-contact-title>p,.as-seo-hero-lead,.as-editorial-hero>div>p:last-child,.axp-hero-copy>p:last-child){font-size:clamp(17px,1.45vw,21px)!important;line-height:1.55!important;color:#48576c!important;-webkit-text-fill-color:#48576c!important}
+.al-route-light.al-site :is(.ar-hero .ar-kicker,.ar-contact-intro .ar-kicker,.as-seo-hero .as-seo-layer,.as-editorial-hero .as-seo-layer,.axp-hero .axp-kicker){display:inline-flex;align-items:center;gap:7px;border:1px solid #dce5f6;background:#ffffffa8;padding:7px 12px;border-radius:99px;color:#344e7e!important;-webkit-text-fill-color:#344e7e!important;letter-spacing:0!important;font-size:12px!important;font-weight:500!important;max-width:100%;text-transform:none!important}
+.al-route-light.al-site :is(.ar-hero .ar-kicker,.ar-contact-intro .ar-kicker,.as-seo-hero .as-seo-layer,.as-editorial-hero .as-seo-layer,.axp-hero .axp-kicker)::before{content:'';flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:#2863d6}
+.al-route-light.al-site :is(.ar-hero-actions>a:first-child,.ar-next-primary,.as-btn.as-btn-metal,.axp-next>a,.sx-btn-solid,.as-seo-chip){border-radius:8px!important}
+.al-route-light.al-site :is(.as-seo-hero-side,.axp-hero-proof){background:#ffffffd9!important;border:1px solid #dce5f4!important;border-radius:14px;padding:clamp(18px,3vw,32px);box-shadow:0 12px 32px #2446780d}
+.al-route-light.al-site :is(.as-seo-hero-side,.axp-hero-proof)::before{display:none!important}
+.al-route-light.al-site :is(.ar-section,.ar-intents,.ar-system-map,.ar-next,.ar-contact-workspace,.as-seo-section,.as-seo-close,.axp-demo-section,.axp-proof-section,.axp-next){padding-block:clamp(52px,7vw,100px)}
+.al-route-light.al-site :is(.ar-head,.ar-next,.ar-intents-grid,.as-seo-section,.as-seo-close,.axp-demo-intro,.axp-proof-head,.axp-next) h2{font-weight:600!important;letter-spacing:-.05em!important}
+.al-route-light.al-site :is(.ar-role,.ar-fit,.as-seo-light,.axp-proof-section){background:#fafbfe!important}
+.al-route-light.al-site :is(.ar-next,.as-seo-close,.as-article-cta,.axp-next){background:radial-gradient(ellipse at 85% 20%,#193b73,#102448 65%)!important}
+.al-route-light.al-site :is(.ar-presence-proof>a>div,.ar-control-preview,.as-guide-card,.ar-standard,.ar-business-proof,.as-editorial-callout){border-radius:14px!important;overflow:hidden}
+.al-route-light.al-site .ar-product-preview{min-width:0}
+.al-route-light.al-site .ar-product-preview .ap-showcase{margin:0;width:100%;border-radius:16px;padding:10px 12px 0}
+.al-route-light.al-site .ar-product-preview .ap-app{grid-template-columns:104px minmax(0,1fr);min-height:0}
+.al-route-light.al-site .ar-product-preview .ap-sidebar{padding:14px 6px}
+.al-route-light.al-site .ar-product-preview .ap-sidebar strong{font-size:12px;margin:0 2px 14px}
+.al-route-light.al-site .ar-product-preview .ap-sidebar small{font-size:9px}
+.al-route-light.al-site .ar-product-preview .ap-sidebar>span{font-size:10px;padding:7px}
+.al-route-light.al-site .ar-product-preview .ap-app-main{padding:12px}
+.al-route-light.al-site .ar-product-preview .ap-kpis{gap:5px}
+.al-route-light.al-site .ar-product-preview .ap-kpis>div{padding:8px 5px}
+.al-route-light.al-site .ar-product-preview .ap-kpis small{overflow-wrap:anywhere;font-size:10px}
+.al-route-light.al-site .ar-product-preview .ap-dashboard-bottom{grid-template-columns:1fr}
+.al-route-light.al-site .ar-product-preview .ap-tasklist{display:none}
+.al-route-light.al-site .ar-product-preview .ap-showcase-toolbar{flex-wrap:wrap}
+.al-route-light.al-site .ar-product-preview .ap-window-tag{display:none}
+.al-route-light.al-site .ar-product-preview .ap-window-top>span:nth-child(2){grid-column:2/4;text-align:left}
+.al-route-light.al-site .ar-product-preview .ap-web-preview,.al-route-light.al-site .ar-product-preview .ap-flow{min-height:260px;padding:16px}
+.al-route-light.al-site .ar-product-preview .ap-flow-nodes{gap:8px}
+.al-route-light.al-site .ar-product-preview .ap-flow-node{padding:10px 4px}
+.al-route-light.al-site .ar-product-preview .ap-flow-node strong{font-size:11px;overflow-wrap:anywhere}
+.al-route-light.al-site .ar-product-preview .ap-flow-node:not(:last-child):after{width:9px}
+.al-route-light.al-site :is(.ar-outcomes,.ar-fit-grid,.ar-contact-diagnosis,.ar-system-map-grid){gap:14px;border:0}
+.al-route-light.al-site :is(.ar-outcomes article,.ar-fit-grid>div,.ar-contact-diagnosis article,.ar-system-map-grid a){min-width:0;border:1px solid #e0e6f0!important;border-radius:14px;background:white;padding:clamp(18px,2.4vw,30px)!important;box-shadow:0 3px 12px #172e5006}
+.al-route-light.al-site .ar-outcomes article>strong,.al-route-light.al-site .ar-contact-diagnosis article>strong{margin-top:24px}
+.al-route-light.al-site .ar-outcomes article>p{font-size:clamp(18px,1.8vw,25px)!important;line-height:1.25}
+.al-route-light.al-site .ar-system-map-grid a[data-current=true]{background:#eaf1ff!important;border-color:#a7bfec!important}
+.al-route-light.al-site .ar-system-map-grid a[data-current=true] :is(strong,span,small){color:#123b82!important;-webkit-text-fill-color:#123b82!important}
+.al-route-light.al-site .ar-capability-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border:0}
+.al-route-light.al-site .ar-capability-list article{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px!important;border:1px solid #e0e6f0;border-radius:14px;background:#fff;min-width:0}
+.al-route-light.al-site .ar-capability-list article:hover{background:#f0f5ff}
+.al-route-light.al-site .ar-capability-list article h3{font-size:clamp(22px,2.2vw,30px)!important;line-height:1.2}
+.al-route-light.al-site .ar-capability-list article>b{display:none}
+.al-route-light.al-site .ar-contact-diagnosis{margin-top:clamp(24px,5vw,60px)}
+.al-route-light.al-site .ar-contact-form{box-shadow:0 12px 38px #24467812;border-radius:16px}
+.al-route-light.al-site .as-guide-card{background:white!important;border:1px solid #e0e6f0!important;box-shadow:0 3px 12px #172e5006}
+.al-route-light.al-site .as-guide-grid{gap:16px}
+.al-route-light.al-site .as-article-head{background:linear-gradient(180deg,#edf3ff,#fafbfe)!important}
+.al-route-light.al-site :is(.as-article-content,.as-legal-main) :is(p,li){line-height:1.75!important}
+.al-route-light.al-site .as-legal-toc-new{border:1px solid #e0e6f0;border-radius:12px;padding:20px;background:#fff}
+.al-route-light.al-site .as-legal-main h1{font-weight:600!important;letter-spacing:-.055em!important}
+.lab-root.al-site .lab-head{width:var(--al-shell);padding:clamp(42px,6vw,86px) clamp(20px,4vw,52px);margin-top:18px;margin-bottom:32px;border:1px solid #e0e6f0;border-radius:16px;background:radial-gradient(ellipse at 78% 70%,#dfebff,#f8faff 72%)}
+.lab-root.al-site .lab-h1{font-size:clamp(42px,5.4vw,76px);font-weight:600;letter-spacing:-.06em}
+.lab-root.al-site .lab-product{background:white;border:1px solid #e0e6f0;border-radius:16px;padding:clamp(20px,3.8vw,44px);margin-bottom:24px}
+.lab-root.al-site .lab-stage{border:1px solid #dce5f4;border-radius:12px;box-shadow:0 8px 26px #17365e10}
+.lab-root.al-site .lab-studio{padding-block:clamp(40px,6vw,72px)}
+.md-root.al-site .md-hero{background:radial-gradient(ellipse at 75% 60%,#dfe8ff,#f1f5ff 45%,#fafbfe 80%);color:#101828;border-bottom:1px solid #e4e9f1}
+.md-root.al-site .md-hero h1{color:#101828}
+.md-root.al-site .md-hero .md-wordmark{color:#101828}
+.md-root.al-site .md-wordmark span,.md-root.al-site .md-hero .md-kicker{color:#174ebc}
+.md-root.al-site .md-hero .md-back,.md-root.al-site .md-hero .md-lead{color:#48576c}
+.md-root.al-site .md-hero .md-button{color:#174ebc;background:#fff;border-color:#dce3ed}
+.md-root.al-site .md-hero .md-primary{color:white;background:#174ebc;border-color:#174ebc}
+.md-root.al-site .md-hero .md-primary:hover{background:#123e9a}
+.md-root.al-site .md-terminal{box-shadow:0 20px 55px #18376c26;border-radius:14px}
+.md-root.al-site .md-feature-grid{gap:14px;border:0}
+.md-root.al-site .md-feature-grid article{border:1px solid #e0e6f0;border-radius:14px;background:white;padding:22px}
+.md-root.al-site .md-proof{background:#edf3ff}
+.md-root.al-site .md-end{background:#102448}
+.md-root.al-site .md-install-code{border-radius:14px}
+ /* Weather is a live application: retain sky/night colours, align surfaces and controls. */
+.lw-root.lw-immersive .lw-header{background:rgba(12,27,51,.88);border-bottom-color:#b7d3ff24}
+.lw-root.lw-immersive :is(.lw-rain,.lw-peek,.lw-days,.wt-section,.ww-section,.re-section,.ws-section){border-radius:14px;background:rgba(25,44,74,.88);border:1px solid #b7d3ff26;box-shadow:0 8px 24px #07162a20}
+.lw-root.lw-immersive :is(.lw-tool,.lw-seg,.ww-presets){border-radius:9px}
+.lw-root.lw-immersive :is(.lw-app-tabs button,.lw-seg button,.ww-presets button){border-radius:8px}
+.lw-root.lw-immersive .lw-app-tabs button[aria-current=page]{background:#a2cbff;color:#102448}
+.lw-root.lw-immersive .lw-temp{font-weight:550;letter-spacing:-.06em}
+@media(min-width:721px){.lw-root.lw-immersive .lw-app-tabs{border-radius:12px}}
+@media(max-width:1000px){.al-route-light.al-site .ar-product-preview .ap-app{grid-template-columns:1fr}.al-route-light.al-site .ar-product-preview .ap-sidebar{display:none}.al-route-light.al-site .ar-contact-diagnosis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.al-route-light.al-site :is(.ar-hero-copy,.ar-contact-title,.as-seo-hero,.as-editorial-hero,.as-article-head,.axp-hero) h1{font-size:clamp(36px,9.5vw,54px)!important}.al-route-light.al-site .ar-hero-grid{padding-top:92px}.al-route-light.al-site :is(.ar-contact-intro,.as-seo-hero,.as-editorial-hero,.axp-hero){padding-top:92px}.al-route-light.al-site :is(.ar-outcomes,.ar-fit-grid,.ar-contact-diagnosis,.ar-system-map-grid,.ar-capability-list){grid-template-columns:1fr;gap:10px}.al-route-light.al-site .ar-contact-diagnosis article{min-height:0}.al-route-light.al-site .ar-product-preview .ap-showcase{padding:8px 8px 0}.lab-root.al-site .lab-head{padding:32px 20px}.lab-root.al-site .lab-product{padding:20px}.md-root.al-site .md-feature-grid{grid-template-columns:1fr}.lw-root.lw-immersive :is(.lw-rain,.lw-peek,.lw-days,.wt-section,.ww-section,.re-section,.ws-section){border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.al-site.al-route-light :is(.ar-capability-list article,.ar-system-map-grid a,.as-guide-card){transition:none}}
