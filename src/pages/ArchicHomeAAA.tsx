@@ -9,7 +9,8 @@ import { buildHomeGraph, homeCanonical } from '../seo/homeSchema'
 import { HOME_SEO, siteOgImage } from '../seo/siteSeo'
 import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY, CONTACT_WHATSAPP_URL, CONTACT_MESSAGE_URL } from '../config/contact'
 import '../styles/archic-light.css'
-import '../styles/archic-home-editorial-v5.css'
+import ProductShowcase from '../components/ProductShowcase'
+import '../styles/archic-home-product-v6.css'
 
 type Lang = 'es' | 'en'
 type WorkItem = {
@@ -128,7 +129,7 @@ export default function ArchicHomeAAA() {
   const weatherHref = p(L, 'lab/weather')
 
   return (
-    <div className="al-site al-home-editorial" data-quality-standard="aaa-design-light-blue-v4">
+    <div className="al-site al-home-product" data-quality-standard="aaa-design-light-blue-v4">
       <Helmet htmlAttributes={{ lang: L }}>
         <title>{seo.title}</title>
         <meta name="description" content={seo.description} />
@@ -162,27 +163,29 @@ export default function ArchicHomeAAA() {
         <section className="al-hero" id="home" data-archic-view="hero">
           <div className="al-shell">
             <div className="al-hero-grid">
-              <div className="ae-art" aria-hidden="true"><div className="ae-orbit ae-orbit-a" /><div className="ae-orbit ae-orbit-b" /><div className="ae-orbit ae-orbit-c" /><div className="ae-art-core" /></div>
-              <div className="ae-coordinate" aria-hidden="true"><span>ARCHIC / 01</span><span>STUDIO + LAB</span></div>
               <div className="al-hero-copy">
-                <p className="al-label">{c.hero.label}</p>
-                <h1 className="al-h1">{L === 'es' ? <>Diseñamos<br /><span className="ae-title-accent">lo que viene.</span></> : <>We design<br /><span className="ae-title-accent">what comes next.</span></>}</h1>
+                <p className="al-label"><span className="ap-label-dot" aria-hidden="true" />{c.hero.label}</p>
+                <h1 className="al-h1">{L === 'es' ? <>Diseñamos <span>lo que viene.</span></> : <>We design <span>what comes next.</span></>}</h1>
               </div>
               <div className="al-hero-rail">
                 <p className="al-lead">{c.hero.lead}</p>
-                <p className="al-hero-statement">{c.hero.statement}</p>
                 <div className="al-actions">
-                  <a className="al-btn al-btn-primary" href={auditHref} data-archic-intent="hero:project">{c.hero.primary}</a>
-                  <a className="al-link" href="#divisions" data-archic-intent="hero:divisions">{c.hero.secondary} <span aria-hidden="true">→</span></a>
+                  <a className="al-btn al-btn-primary" href={auditHref} data-archic-intent="hero:project">{c.hero.primary} <span aria-hidden="true">→</span></a>
+                  <a className="al-link" href="#divisions" data-archic-intent="hero:divisions">{c.hero.secondary} <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
+              <ProductShowcase lang={L} />
             </div>
-            <div className="ae-caption"><span>{L === 'es' ? 'Diseño. Ingeniería. Investigación.' : 'Design. Engineering. Research.'}</span><span>01 — 02</span></div>
+            <div className="ap-facts">
+              <div><strong>02</strong><span>{L === 'es' ? 'Divisiones' : 'Divisions'}</span></div>
+              <div><strong>349 €</strong><span>{L === 'es' ? 'Webs · + IVA' : 'Websites · + VAT'}</span></div>
+              <div><strong>02</strong><span>{L === 'es' ? 'Productos de Lab' : 'Lab products'}</span></div>
+            </div>
             <nav className="al-divisions" id="divisions" aria-label={L === 'es' ? 'Divisiones de Archic' : 'Archic divisions'}>
               {c.divisions.map(([no, name, description, action, slug]) => (
                 <a className="al-division" key={slug} href={p(L, slug)} data-archic-intent={`division:${slug}`}>
                   <span className="al-division-no">{no} / {slug === 'studio' ? 'STUDIO' : 'LAB'}</span>
-                  <div className={`ae-division-art ae-division-${slug}`} aria-hidden="true"><i /><i /><i /></div>
+                  <div className={`ap-division-icon ap-icon-${slug}`} aria-hidden="true"><i /><i /><i /></div>
                   <h2>{name}</h2>
                   <p>{description}</p>
                   <span className="al-division-action">{action} <span aria-hidden="true">→</span></span>
@@ -237,6 +240,7 @@ export default function ArchicHomeAAA() {
               {c.system.items.map(([name, label, headline, scope], i) => (
                 <article className="al-service" key={name}>
                   <span>0{i + 1}</span>
+                  <div className={`ap-service-visual ap-service-${name.toLowerCase()}`} aria-hidden="true"><i /><i /><i /><i /></div>
                   <h3>{label}<small>Archic {name}</small></h3>
                   <div><p>{headline}</p><p>{scope}</p></div>
                   <a className="al-link" href={p(L, name.toLowerCase())}>{c.system.more} <span aria-hidden="true">→</span></a>
@@ -258,11 +262,13 @@ export default function ArchicHomeAAA() {
             </div>
             <div className="al-lab-products">
             <a className="al-lab-product al-lab-midas" href={p(L, 'lab/midas')} data-archic-intent="lab:midas">
+              <div className="ap-lab-art ap-midas-art" aria-hidden="true"><i /><i /><i /><b>midas</b></div>
               <span>{L === 'es' ? 'Código abierto · MIT' : 'Open source · MIT'}</span><h3>Midas</h3>
               <p>{L === 'es' ? 'Memoria local y persistente para agentes de IA.' : 'Local, persistent memory for AI agents.'}</p>
               <span className="al-link">{L === 'es' ? 'Explorar Midas' : 'Explore Midas'} <span aria-hidden="true">→</span></span>
             </a>
             <a className="al-lab-product" href={weatherHref} data-archic-intent="lab:weather">
+              <div className="ap-lab-art ap-weather-art" aria-hidden="true"><i /><i /><i /><b>Weather</b></div>
               <span>{c.lab.productStatus}</span><h3>Weather</h3><p>{c.lab.productBody}</p>
               <span className="al-link">{c.lab.product} <span aria-hidden="true">→</span></span>
             </a>
