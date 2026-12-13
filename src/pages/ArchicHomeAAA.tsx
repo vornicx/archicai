@@ -9,6 +9,7 @@ import { buildHomeGraph, homeCanonical } from '../seo/homeSchema'
 import { HOME_SEO, siteOgImage } from '../seo/siteSeo'
 import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY, CONTACT_WHATSAPP_URL, CONTACT_MESSAGE_URL } from '../config/contact'
 import '../styles/archic-light.css'
+import '../styles/archic-home-editorial-v5.css'
 
 type Lang = 'es' | 'en'
 type WorkItem = {
@@ -127,7 +128,7 @@ export default function ArchicHomeAAA() {
   const weatherHref = p(L, 'lab/weather')
 
   return (
-    <div className="al-site" data-quality-standard="aaa-design-light-blue-v4">
+    <div className="al-site al-home-editorial" data-quality-standard="aaa-design-light-blue-v4">
       <Helmet htmlAttributes={{ lang: L }}>
         <title>{seo.title}</title>
         <meta name="description" content={seo.description} />
@@ -161,9 +162,11 @@ export default function ArchicHomeAAA() {
         <section className="al-hero" id="home" data-archic-view="hero">
           <div className="al-shell">
             <div className="al-hero-grid">
+              <div className="ae-art" aria-hidden="true"><div className="ae-orbit ae-orbit-a" /><div className="ae-orbit ae-orbit-b" /><div className="ae-orbit ae-orbit-c" /><div className="ae-art-core" /></div>
+              <div className="ae-coordinate" aria-hidden="true"><span>ARCHIC / 01</span><span>STUDIO + LAB</span></div>
               <div className="al-hero-copy">
                 <p className="al-label">{c.hero.label}</p>
-                <h1 className="al-h1">{c.hero.title}</h1>
+                <h1 className="al-h1">{L === 'es' ? <>Diseñamos<br /><em>lo que viene.</em></> : <>We design<br /><em>what comes next.</em></>}</h1>
               </div>
               <div className="al-hero-rail">
                 <p className="al-lead">{c.hero.lead}</p>
@@ -174,10 +177,12 @@ export default function ArchicHomeAAA() {
                 </div>
               </div>
             </div>
+            <div className="ae-caption"><span>{L === 'es' ? 'Diseño. Ingeniería. Investigación.' : 'Design. Engineering. Research.'}</span><span>01 — 02</span></div>
             <nav className="al-divisions" id="divisions" aria-label={L === 'es' ? 'Divisiones de Archic' : 'Archic divisions'}>
               {c.divisions.map(([no, name, description, action, slug]) => (
                 <a className="al-division" key={slug} href={p(L, slug)} data-archic-intent={`division:${slug}`}>
                   <span className="al-division-no">{no} / {slug === 'studio' ? 'STUDIO' : 'LAB'}</span>
+                  <div className={`ae-division-art ae-division-${slug}`} aria-hidden="true"><i /><i /><i /></div>
                   <h2>{name}</h2>
                   <p>{description}</p>
                   <span className="al-division-action">{action} <span aria-hidden="true">→</span></span>
