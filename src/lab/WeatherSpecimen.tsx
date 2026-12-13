@@ -12,13 +12,15 @@ const ECIJA = { lat: 37.541, lon: -5.083, timeZone: 'Europe/Madrid' }
 export function WeatherSpecimen({ lang }: { lang: 'es' | 'en' }) {
   const [payload, setPayload] = useState<WeatherPayload | null>(null)
   const [failed, setFailed] = useState(false)
+  const [requested, setRequested] = useState(false)
   useEffect(() => {
+    if (!requested) return
     const ctrl = new AbortController()
     fetchForecast(ECIJA.lat, ECIJA.lon, ctrl.signal).then(setPayload).catch((e: unknown) => {
       if (!(e instanceof Error && e.name === 'AbortError')) setFailed(true)
     })
     return () => ctrl.abort()
-  }, [])
+  }, [requested])
   const locale = lang === 'es' ? 'es-ES' : 'en-GB'
   const hourly = useMemo(() => (payload ? upcomingHourly(payload.points, Date.now(), 24) : []), [payload])
   const now = hourly[0]
@@ -48,7 +50,14 @@ export function WeatherSpecimen({ lang }: { lang: 'es' | 'en' }) {
           </p>
         </>
       ) : (
-        <p className="lab-specimen-off">{failed ? t.off : t.loading}</p>
+        <div className="lab-specimen-off">
+          {requested ? <p role="status">{failed ? t.off : t.loading}</p> : (
+            <>
+              <p>{lang === 'es' ? 'Predicción por horas · MET Norway' : 'Hourly forecast · MET Norway'}</p>
+              <button type="button" className="lab-specimen-load" onClick={() => setRequested(true)}>{lang === 'es' ? 'Cargar predicción' : 'Load forecast'}</button>
+            </>
+          )}
+        </div>
       )}
     </div>
   )

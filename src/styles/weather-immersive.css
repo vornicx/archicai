@@ -192,7 +192,7 @@
   letter-spacing:-.052em;cursor:pointer;border-radius:13px;list-style:none;
   -webkit-tap-highlight-color:transparent;touch-action:manipulation;
 }
-.lw-root.lw-immersive .lw-city-trigger>span:first-child{min-width:0;max-width:calc(100vw - 82px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lw-root.lw-immersive .lw-city-trigger>span:first-child{min-width:0;max-width:calc(100vw - 82px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.26;padding-block:2px}
 .lw-root.lw-immersive .lw-city-trigger>.lw-city-chevron{font-size:24px;color:#BDD5F2;font-weight:350;transition:transform .17s ease}
 .lw-root.lw-immersive .lw-location-drawer[open] .lw-city-chevron{transform:rotate(180deg)}
 .lw-root.lw-immersive .lw-city-trigger:focus-visible{outline:2px solid #C3E0FF;outline-offset:1px}

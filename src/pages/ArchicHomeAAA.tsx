@@ -166,7 +166,7 @@ export default function ArchicHomeAAA() {
               <div className="ae-coordinate" aria-hidden="true"><span>ARCHIC / 01</span><span>STUDIO + LAB</span></div>
               <div className="al-hero-copy">
                 <p className="al-label">{c.hero.label}</p>
-                <h1 className="al-h1">{L === 'es' ? <>Diseñamos<br /><em>lo que viene.</em></> : <>We design<br /><em>what comes next.</em></>}</h1>
+                <h1 className="al-h1">{L === 'es' ? <>Diseñamos<br /><span className="ae-title-accent">lo que viene.</span></> : <>We design<br /><span className="ae-title-accent">what comes next.</span></>}</h1>
               </div>
               <div className="al-hero-rail">
                 <p className="al-lead">{c.hero.lead}</p>

@@ -291,7 +291,7 @@ function PresenceProof({ lang }: { lang: Lang }) {
     <div className="ar-presence-proof">
       {WORK_PROOF.map((item, index) => (
         <a href={explorationPath(lang, item.slug)} key={item.slug} data-reveal data-archic-intent={`presence-proof:${item.slug}`}>
-          <div><img src={item.preview} alt="" loading="lazy" /><span>0{index + 1} / {item.kind}</span></div>
+          <div><img src={item.preview} alt="" loading="eager" decoding="async" /><span>0{index + 1} / {item.kind}</span></div>
           <strong>{lang === 'es' ? item.es : item.en}</strong>
           <small>{lang === 'es' ? 'DATOS FICTICIOS / DEMO · ABRIR' : 'FICTIONAL DATA / DEMO · OPEN'}</small>
         </a>
