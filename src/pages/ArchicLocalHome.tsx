@@ -20,21 +20,6 @@ function Copy({text,lang}:{text:string;lang:string}) {
   return <button className="alc-copy" type="button" onClick={async()=>{try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600)}catch{setCopied(false)}}}>{copied?bilingual('Copiado','Copied',lang):bilingual('Copiar','Copy',lang)} <span aria-hidden="true">↗︎</span></button>
 }
 
-function SignalGraphic() {
-  // Authored geometric illustration: schematic, not an actual chip, data or benchmark.
-  const traces=Array.from({length:18},(_,i)=>({x:40+i*27,level:Math.floor(i/3)%5,delay:(i%4)*.35}))
-  return <svg viewBox="0 0 640 460" className="alc-signal" role="img" aria-label="Archic local network illustration">
-    <defs><pattern id="circuit-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#075BCD" strokeOpacity=".09" strokeWidth="1"/></pattern><linearGradient id="trace-blue" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#0d79f4"/><stop offset="1" stopColor="#075BCD"/></linearGradient></defs>
-    <rect x="0" y="0" width="640" height="460" fill="#ecf4ff"/><rect x="0" y="0" width="640" height="460" fill="url(#circuit-grid)"/>
-    {Array.from({length:9},(_,j)=><path key={j} d={`M${-35+j*8} ${410-j*25} C${135+j*9} ${375-j*16},${-35+j*19} ${105+j*15},${215+j*10} ${95+j*13} S${420+j*8} ${52+j*22},${695-j*14} ${85+j*18}`} stroke="#075BCD" strokeOpacity={.11+j*.025} strokeWidth="1.2" fill="none"/>)}
-    {traces.map(({x,level,delay},i)=><g key={i}><path d={`M${x} 460V${372-level*8}L${x+24} ${348-level*8}H${Math.max(230,x+26)}`} fill="none" stroke="#075BCD" opacity=".27"/><circle cx={x} cy={372-level*8} r="3" fill="#075BCD" className="alc-signal-pulse" style={{animationDelay:`${delay}s`}}/></g>)}
-    <g transform="translate(210 96)"><rect x="-18" y="-18" width="260" height="260" rx="4" fill="none" stroke="#075BCD" strokeOpacity=".20" strokeDasharray="3 7"/><rect width="224" height="224" rx="4" fill="#075BCD"/><g stroke="#cbe2ff" strokeOpacity=".65" fill="none">{Array.from({length:8},(_,i)=><path key={i} d={`M${18+i*27} 0v-12 M${18+i*27} 224v12 M0 ${18+i*27}h-12 M224 ${18+i*27}h12`}/>)}</g><rect x="12" y="12" width="200" height="200" rx="2" fill="none" stroke="#b5d5ff" strokeOpacity=".4"/><path d="M31 170 112 39 193 170h-32l-49-91-49 91z M86 170h52l-26-44z" fill="#fff"/><path d="M20 20h15M20 20v15M204 20h-15m15 0v15M20 204h15m-15 0v-15M204 204h-15m15 0v-15" stroke="#fff" strokeWidth="2" fill="none"/></g>
-    <path d="M210 208H108L64 164H0 M434 208h106l45 44h55 M322 96V38h116l40-38 M322 320v55H480l40 85" fill="none" stroke="url(#trace-blue)" strokeWidth="2"/>
-    <circle cx="108" cy="208" r="5" fill="#075BCD"/><circle cx="540" cy="208" r="5" fill="#075BCD"/><circle cx="438" cy="38" r="4" fill="#075BCD"/><circle cx="480" cy="375" r="4" fill="#075BCD"/>
-    <text x="20" y="28" fill="#075BCD" fontSize="11" fontFamily="IBM Plex Mono,monospace" letterSpacing="2">LOCAL / ARCHIC</text><text x="20" y="437" fill="#075BCD" fontSize="10" fontFamily="IBM Plex Mono,monospace" letterSpacing="1.5">01 / OPEN SYSTEM</text>
-  </svg>
-}
-
 function Planner({lang}:{lang:string}) {
   const [available,setAvailable]=useState(12),[parameters,setParameters]=useState(7),[bits,setBits]=useState(4),[overhead,setOverhead]=useState(2)
   const fit=estimateFit({parametersB:parameters,bits,availableGiB:available,overheadGiB:overhead})
@@ -100,8 +85,31 @@ export default function ArchicLocalHome(){
     <Helmet htmlAttributes={{lang}}><title>{title}</title><meta name="description" content={description}/><meta name="theme-color" content="#F8F9FB"/><link rel="canonical" href={url}/><link rel="alternate" hrefLang="es" href="https://archic.es/"/><link rel="alternate" hrefLang="en" href="https://archic.es/en/"/><link rel="alternate" hrefLang="x-default" href="https://archic.es/"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={og}/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={og}/><script type="application/ld+json">{JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':'https://archic.es/#organization',name:'Archic',url:'https://archic.es/',logo:'https://archic.es/brand/archic-symbol-2026.svg',description},{'@type':'WebSite','@id':'https://archic.es/#website',name:'Archic',url:'https://archic.es/',inLanguage:['es','en'],publisher:{'@id':'https://archic.es/#organization'}},{'@type':'WebPage',name:title,url,description,inLanguage:lang,isPartOf:{'@id':'https://archic.es/#website'}}]})}</script></Helmet>
     <header className="alc-header"><div className="alc-header-inner"><a href={home} className="alc-logo" aria-label="Archic"><img src="/brand/archic-symbol-2026.svg" width="38" height="38" alt=""/><span>archic<span>.</span></span></a><nav className="alc-desktop" aria-label={es?'Navegación principal':'Main navigation'}><a href="#planner">{es?'Herramientas':'Tools'}</a><a href="#selected-work">{es?'Proyectos':'Projects'}</a><a href="#method">{es?'Aprender':'Learn'}</a><a href="#community">{es?'Comunidad':'Community'}</a></nav><div className="alc-header-actions"><a href={es?'/en/':'/'} className="alc-lang" hrefLang={es?'en':'es'}>{es?'EN':'ES'}</a><a href={PROJECT_REPO} className="alc-header-gh">GitHub ↗︎</a><button type="button" className="alc-menu" aria-label={menu?(es?'Cerrar menú':'Close menu'):(es?'Abrir menú':'Open menu')} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?'✕':'☰'}</button></div></div>{menu&&<nav className="alc-mobile"><a href="#planner" onClick={()=>setMenu(false)}>{es?'Herramientas':'Tools'}</a><a href="#selected-work" onClick={()=>setMenu(false)}>{es?'Proyectos':'Projects'}</a><a href="#method" onClick={()=>setMenu(false)}>{es?'Aprender':'Learn'}</a><a href="#community" onClick={()=>setMenu(false)}>{es?'Comunidad':'Community'}</a><a href={studio}>Studio ↗︎</a><a href={PROJECT_REPO}>GitHub ↗︎</a></nav>}</header>
     <main id="main-content" tabIndex={-1}>
-      <section className="alc-hero alc-container"><div className="alc-hero-copy"><span className="alc-index"><i/> ARCHIC / LOCAL AI LAB</span><h1>{es?<>La IA,<br/>en tus <span>manos.</span></>:<>AI, in <br/>your <span>hands.</span></>}</h1><p>{es?'Un espacio abierto para que cualquiera pueda aprender, ejecutar y construir con IA en su propio equipo.':'An open space for anyone to learn, run and build with AI on their own machine.'}</p><div className="alc-actions"><a className="alc-primary" href="#planner">{es?'Calcula tu equipo':'Size your machine'} →</a><a className="alc-text-link" href="#selected-work">{es?'Explora proyectos':'Explore projects'} ↗︎</a></div><div className="alc-hero-foot">{es?'GRATUITO · SIN CUENTA · HERRAMIENTAS LOCALES':'FREE · NO ACCOUNT · LOCAL TOOLS'}</div></div><div className="alc-hero-visual"><SignalGraphic/><div className="alc-visual-caption"><span>{es?'UNA COMUNIDAD POR CONSTRUIR':'A COMMUNITY TO BUILD'}</span><span>FIG. 01 / ARCHIC</span></div></div></section>
-      <div className="alc-band"><div className="alc-container"><span>{es?'Primero tu equipo.':'Your hardware first.'}</span><span>{es?'Después, el modelo.':'Then, the model.'}</span><span>{es?'Siempre, tus datos.':'Always, your data.'}</span></div></div>
+      <section className="alc-hero alc-container">
+        <div className="alc-hero-copy">
+          <div className="alc-edition"><span>ARCHIC / LOCAL AI</span><span>{es?'LABORATORIO ABIERTO':'OPEN LAB'}</span></div>
+          <h1>{es?<>La IA vuelve<br/>a casa.</>:<>AI comes<br/>home.</>}</h1>
+          <p>{es?'Ejecuta tus propios modelos. Aprende a construir con IA. Mantén el control de tu equipo y tus datos.':'Run your own models. Learn to build with AI. Stay in control of your machine and your data.'}</p>
+          <div className="alc-actions"><a className="alc-primary" href="#planner">{es?'Encuentra tu modelo':'Find your model'} <span aria-hidden="true">→</span></a><a className="alc-text-link" href="#selected-work">{es?'Explora el ecosistema':'Explore the ecosystem'} ↗︎</a></div>
+          <div className="alc-hero-foot"><i/>{es?'Herramientas gratuitas · Sin cuenta':'Free tools · No account'}</div>
+        </div>
+        <figure className="alc-hero-visual alc-editorial-image">
+          <img src="/media/local-ai/personal-computing.webp" alt={es?'Una persona consultando su correo en un ordenador público de Lund en 1998.':'A person using a public email computer in Lund in 1998.'} width="1400" height="1344" fetchPriority="high"/>
+          <div className="alc-photo-mark" aria-hidden="true"><span>01</span><span>THE PERSONAL<br/>COMPUTING ERA</span></div>
+          <figcaption className="alc-visual-caption"><span>{es?'Lund, 1998 · Un momento en la historia digital':'Lund, 1998 · A moment in digital history'}</span><a href="https://commons.wikimedia.org/wiki/File:Woman_at_a_computer_intended_for_email.png">{es?'Archivo / fuente':'Archive / source'} ↗︎</a></figcaption>
+        </figure>
+      </section>
+      <section className="alc-entry alc-container" aria-label={es?'Empieza aquí':'Start here'}>
+        {[
+          ['01',es?'Ejecutar':'Run',es?'Descubre qué modelo cabe en tu ordenador.':'Find a model that fits your computer.','#planner'],
+          ['02',es?'Construir':'Build',es?'Proyectos abiertos para crear tu propia IA.':'Open projects for building your own AI.','#selected-work'],
+          ['03',es?'Compartir':'Share',es?'Mide, documenta y comparte tu experiencia.':'Measure, document and share your experience.','#community'],
+        ].map(([n,t,d,h])=><a href={h} key={n}><span className="alc-entry-no">{n} /</span><div><h2>{t}</h2><p>{d}</p></div><span className="alc-entry-arrow" aria-hidden="true">↗</span></a>)}
+      </section>
+      <section className="alc-feature alc-container" aria-label={es?'Proyecto destacado':'Featured project'}>
+        <div className="alc-feature-content"><span className="alc-feature-kicker">{es?'EN EL LABORATORIO / 001':'FROM THE LAB / 001'}</span><div className="alc-feature-title">Midas<span>.</span></div><p>{es?'Memoria local y control para tus agentes de IA.':'Local memory and control for your AI agents.'}</p><a href="https://midas.archic.es/" className="alc-feature-link">{es?'Conoce Midas':'Meet Midas'} →</a><a className="alc-feature-source" href="https://github.com/vornicx/Midas">Open source ↗︎</a></div>
+        <div className="alc-feature-art"><img src="/media/local-ai/midas-brand.webp" width="1600" height="478" loading="lazy" decoding="async" alt="Midas — official brand artwork"/></div>
+      </section>
       <Planner lang={lang}/>
       <Directory lang={lang}/>
       <section id="method" className="alc-section alc-container alc-learning"><div className="alc-section-title"><div><span className="alc-index">03 / GET STARTED</span><h2>{es?'De cero a local.':'From zero to local.'}</h2></div><p>{es?'La ruta directa para tu primera prueba.':'The shortest path to your first run.'}</p></div>

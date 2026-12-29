@@ -42,3 +42,7 @@ Project mode: `production`
 
 ## Local AI community home (2026-12-29)
 The Open Signal schematic in `ArchicLocalHome.tsx` and bilingual Open Graph PNGs under `public/media/local-ai/` are original programmatic Archic-composed artwork based on the canonical symbol; no third-party photography or fabricated hardware data. Geist used on the website under its existing OFL license; Open Graph artwork typeset with DejaVu Sans (Bitstream Vera/DejaVu license). The directory links straight to official project sources. Qwen2.5 reference file sizes from https://ollama.com/library/qwen2.5/tags (checked 2026-12-29); runtime sizing is explicitly hypothetical. No new hosted telemetry or external data transfer.
+
+### Local AI editorial cover
+- `public/media/local-ai/personal-computing.webp`: Firma Hagblom-Foto, Alvin/Universitetsbiblioteket, Lunds universitet. Woman at a computer intended for email, Lund, 1998. Public domain; [source](https://commons.wikimedia.org/wiki/File:Woman_at_a_computer_intended_for_email.png). Resized and converted to WebP; cover presentation via CSS. The photograph is historical, not a depiction of product users.
+- `public/media/local-ai/midas-brand.webp`: original Midas project brand banner (owner's repository, [source](https://github.com/vornicx/Midas/blob/main/docs/brand/banner.png)), resized and converted to WebP; no invented product screenshot.
