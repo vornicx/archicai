@@ -17,3 +17,6 @@ The working tools, guides, links and no-account model remain unchanged. The cove
 
 ### Archic itself is the lab
 The root site is now the laboratory, rather than a marketing site with a separate lab division. The root navigation and calls to action link to the actual research protocol, project ecosystem, local tools and community. The previous lab index remains accessible as a research archive, while Studio and contact are secondary footer links. The site's editorial cover remains intact.
+
+### Independent local AI directory
+Archic's homepage now leads with a searchable bilingual directory of 31 curated resources, covering inference, models, hardware, building, training, privacy, evaluation, guides, and contribution. The NVIDIA-only filter points to official developer and RTX material without implying partnership, certification, or that every feature is offline. Privacy field guide distinguishes local execution from privacy guarantees; its checklist remains in page memory. The existing model memory estimator, open projects, benchmark protocol and result form remain functional. Sources are linked directly in the resource index. Initial reference review 2026-12-29.
