@@ -14,7 +14,7 @@ import {
   sitePageCanonical,
   type SitePageKey,
 } from '../src/seo/siteSeo'
-import { buildHomeGraph, homeCanonical } from '../src/seo/homeSchema'
+import { buildHomeGraph, homeCanonical, homeOgImage } from '../src/seo/homeSchema'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const GSC_TOKEN = 'y-ywY3wwLbE0VyTO3ex8Nf7c4FWClx9R_y4mz_V75ks'
@@ -48,10 +48,13 @@ function headDocument(input: {
   description: string
   ogAlt: string
   graph: unknown
+  image?: string
+  themeColor?: string
+  snapshot?: string
   alternates: { es: string; en: string; xDefault: string }
 }) {
   const { lang, canonical, title, description, ogAlt, graph, alternates } = input
-  const image = siteOgImage(lang)
+  const image = input.image ?? siteOgImage(lang)
 
   return `<!doctype html>
 <html lang="${lang}">
@@ -69,7 +72,7 @@ function headDocument(input: {
     <link rel="alternate" hreflang="es" href="${alternates.es}" />
     <link rel="alternate" hreflang="en" href="${alternates.en}" />
     <link rel="alternate" hreflang="x-default" href="${alternates.xDefault}" />
-    <meta name="theme-color" content="#0a0a0b" />
+    <meta name="theme-color" content="${input.themeColor ?? '#0a0a0b'}" />
     <link rel="icon" href="/brand/archic-symbol-2026.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=${BRAND_VERSION}" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${BRAND_VERSION}" />
@@ -96,7 +99,7 @@ function headDocument(input: {
     <script type="application/ld+json">${JSON.stringify(graph)}</script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">${input.snapshot ?? ''}</div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
@@ -145,9 +148,13 @@ for (const lang of ['es', 'en'] as const) {
       ogAlt: seo.ogAlt,
       graph: buildHomeGraph(lang),
       alternates: homeAlternates,
+      image: homeOgImage(lang),
+      themeColor: '#F8F9FB',
+      snapshot: `<main style="background:#F8F9FB;color:#101217;max-width:1180px;margin:auto;padding:56px 24px;font-family:system-ui,sans-serif"><a href="/" style="font-size:30px;font-weight:bold;color:#075BCD;text-decoration:none">archic.</a><h1 style="font-size:clamp(42px,8vw,82px);letter-spacing:-.06em">${lang === 'es' ? 'La IA, en tus manos.' : 'AI, in your hands.'}</h1><p>${esc(seo.description)}</p><p><a href="https://midas.archic.es/">Midas</a> · <a href="${lang === 'en' ? '/en/' : '/'}lab/">Archic Lab</a> · <a href="${lang === 'en' ? '/en/' : '/'}studio/">Archic Studio</a> · <a href="${lang === 'en' ? '/en/' : '/'}lab/weather/">Weather</a></p><p>${lang === 'es' ? 'Activa JavaScript para usar las herramientas locales.' : 'Enable JavaScript to use the local tools.'}</p></main>`,
+
     }),
   )
-  console.log(`written commercial home ${lang === 'en' ? 'en/' : ''}index.html`)
+  console.log(`written local AI community home ${lang === 'en' ? 'en/' : ''}index.html`)
 }
 
 const sitemapPath = resolve(ROOT, 'public', 'sitemap.xml')

@@ -171,3 +171,6 @@ A future change fails when:
 10. the page becomes more technically clever but less desirable.
 
 For substantial redesigns, AAA Design still requires reference research, three territories, rendered concept critique and responsive QA before this direction may be replaced.
+
+## 29 December 2026 · Open Signal (v5 homepage only)
+Vadim requested the community-focused local AI chapter. The homepage now leads with the open local-AI lab and useful tools, not commercial conversion. Archic Studio, service routes, Lab Weather and existing legal pages retain their contracts. Canonical white/blue and Geist remain; new native SVG circuit illustration and real interactive memory-budget planner form the signature. See `docs/local-ai-direction.md` for the chosen territory, truthful scope and sources.

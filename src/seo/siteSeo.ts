@@ -6,7 +6,7 @@ export const BRAND_VERSION = '20260827'
 export const ARCHIC_SYMBOL_URL = `${SITE_ORIGIN}/brand/archic-symbol-2026.svg`
 export const ARCHIC_LOCKUP_URL = `${SITE_ORIGIN}/brand/archic-lockup-dark.svg`
 export const ARCHIC_COMMERCIAL_SUMMARY_ES =
-  'Archic reúne Archic Studio, diseño web y software a medida para empresas de España y todo el mundo, y Archic Lab, investigación y productos digitales propios.'
+  'Archic es un laboratorio abierto de IA local: herramientas gratuitas, recursos, proyectos y experimentos. Archic Studio conserva sus servicios de diseño web y software a medida.'
 const OG_VERSION = `v=${BRAND_VERSION}`
 
 export const ARCHIC_BASE = {
@@ -68,15 +68,15 @@ type SeoEntry = {
 
 export const HOME_SEO: Record<Lang, SeoEntry> = {
   es: {
-    title: 'Archic | Diseño web, software y productos digitales',
-    description: 'Archic reúne Archic Studio, diseño web y software a medida para empresas de España y todo el mundo, y Archic Lab, investigación y productos digitales propios.',
-    ogAlt: 'Archic — Studio y Lab',
+    title: 'Archic — IA local, para todos',
+    description: 'Un laboratorio abierto para aprender, ejecutar, medir y construir con IA local. Herramientas, modelos, guías y proyectos abiertos.',
+    ogAlt: 'Archic — IA local, para todos',
     schemaName: 'Archic',
   },
   en: {
-    title: 'Archic | Web design, software and digital products',
-    description: 'Archic brings together Archic Studio, web design and custom software for businesses worldwide, and Archic Lab, research and independent digital products.',
-    ogAlt: 'Archic — Studio and Lab',
+    title: 'Archic — Local AI, for everyone',
+    description: 'An open lab to learn, run, measure and build with local AI. Tools, models, guides and open projects.',
+    ogAlt: 'Archic — Local AI, for everyone',
     schemaName: 'Archic',
   },
 }

@@ -1,0 +1,10 @@
+# Archic local AI chapter · 29 December 2026
+
+Vadim requested that the website move toward a useful local-AI community. The core product truth is an independent open lab; this is not a claim that a large community or hosted service already exists.
+
+Three territories:
+1. **Open Signal** — clean light paper, precise cobalt signal paths, a practical model-memory calculator as signature. Existing Archic symbol embedded in an original schematic. Chosen.
+2. **Field Notes** — notebook-like research journal; compelling editorial cadence but weak immediate utility.
+3. **Hardware Exchange** — hardware comparison board; useful with measured community submissions, but would create false social proof before reports exist.
+
+The selected world uses approved Archic blue #075BCD and Geist. Native vector schematic; no stock or generative media. The live memory calculator, curated source directory and downloadable self-reported benchmark form are functional now, not claimed hosted services. Preserve studio, business, weather, contact and existing legal routes. ES/EN home is symmetric; no account or automatic external calls in new utilities. Source links are direct from official projects; model examples checked 29 Dec 2026. Runtime estimates and reported benchmark results are distinct. Community contribution is explicitly manual through GitHub.

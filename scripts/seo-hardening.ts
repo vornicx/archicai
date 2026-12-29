@@ -116,21 +116,8 @@ function landingSnapshot(page: ServicePage) {
 }
 
 function homeSnapshot(lang: 'es' | 'en') {
-  const seo = HOME_SEO[lang]
-  const isEs = lang === 'es'
-  const prefix = isEs ? '' : '/en'
-  const core = SITE_PAGES.slice(0, 3)
-    .map((page) => {
-      const item = SITE_PAGE_SEO[lang][page]
-      return `<article><h2>${esc(item.schemaName)}</h2><p>${esc(item.description)}</p><a href="${prefix}/${page}/">${isEs ? 'Ver servicio' : 'Explore service'}</a></article>`
-    })
-    .join('')
-
-  const searchLinks = isEs
-    ? `<section><span class="eyebrow">Búsqueda / Servicios</span><h2>Servicios de diseño web y software</h2><nav aria-label="Servicios principales"><a href="/diseno-web-para-empresas/">Diseño web para empresas</a><a href="/desarrollo-web-a-medida/">Desarrollo web a medida</a><a href="/diseno-web-sevilla/">Diseño web en Sevilla</a><a href="/diseno-web-ecija/">Diseño web en Écija</a><a href="/desarrollo-web-sevilla/">Desarrollo web en Sevilla</a><a href="/diseno-web-marbella/">Diseño web en Marbella</a><a href="/diseno-web-inmobiliarias/">Web para inmobiliarias</a><a href="/diseno-web-restaurantes/">Web para restaurantes</a><a href="/guias/">Guías</a></nav></section>`
-    : `<section><h2>Remote services for international businesses</h2><nav aria-label="Services"><a href="/en/presence/">Affordable web design</a><a href="/en/control/">Custom business software</a><a href="/en/business/">Automation and integrations</a><a href="/en/studio/">About Archic Studio</a><a href="/en/contact/">Request a website</a></nav></section>`
-
-  return `<header><span class="eyebrow">ARCHIC / DIGITAL SYSTEMS</span><h1>${isEs ? 'Diseño web y software a medida para empresas de todo el mundo' : 'Remote web design and custom software for businesses worldwide'}</h1><p>${esc(seo.description)}</p></header><section><div class="grid">${core}</div></section>${searchLinks}`
+  const isEs = lang === 'es', prefix = isEs ? '' : '/en'
+  return `<header><span class="eyebrow">ARCHIC / LOCAL AI LAB</span><h1>${isEs ? 'La IA, en tus manos.' : 'AI, in your hands.'}</h1><p>${esc(HOME_SEO[lang].description)}</p></header><section><nav><a href="https://midas.archic.es/">Midas</a><a href="${prefix}/lab/">Archic Lab</a><a href="${prefix}/studio/">Archic Studio</a><a href="${prefix}/lab/weather/">Weather</a></nav></section>`
 }
 
 function siteSnapshot(lang: 'es' | 'en', page: SitePageKey) {

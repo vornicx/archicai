@@ -427,6 +427,13 @@ ${ARCHIC_COMMERCIAL_SUMMARY_ES} Contacto: ${CONTACT_MAIL}. Base en ${LOCAL_BUSIN
 
 Esta web no instala cookies, no usa analítica de terceros y no carga recursos externos.
 
+## IA local — Archic Local AI Lab
+
+- Calculadora privada de presupuesto de memoria para inferencia: https://archic.es/#planner
+- Directorio de proyectos: https://archic.es/#selected-work
+- Inicio rápido: https://archic.es/#method
+- Ficha de benchmark autodeclarada, exportada localmente: https://archic.es/#community
+
 ## Servicios
 
 ${es.services.map((s) => `- **${s.title}**: ${s.intro}`).join('\n')}
@@ -541,6 +548,10 @@ const llmsFull = `# Archic — contenido completo
 Origen: ${ORIGIN}/
 
 > ${ARCHIC_COMMERCIAL_SUMMARY_ES}
+
+## IA local — Archic Local AI Lab
+
+Calculadora de memoria, directorio abierto, guía de inicio y exportación local de fichas de benchmark. Los resultados estimados y autodeclarados no son mediciones verificadas.
 
 ## ${es.facts.title}
 

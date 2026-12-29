@@ -6,7 +6,7 @@ import { ARCHIC_COMMERCIAL_SUMMARY_ES, BRAND_VERSION, HOME_SEO } from '../src/se
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SKIP = new Set(['.git', 'node_modules', 'dist', '.vercel'])
 const IDENTITY_DATE = '2026-08-12'
-const CONTENT_REVIEW_DATE = '2026-08-29'
+const CONTENT_REVIEW_DATE = '2026-12-29'
 const BRAND_QUERY = `v=${BRAND_VERSION}`
 const SYMBOL_PATH = '/brand/archic-symbol-2026.svg'
 const SYMBOL_URL = `https://archic.es${SYMBOL_PATH}`
@@ -21,7 +21,7 @@ const BRAND_LINKS = [
   `    <link rel="manifest" href="/manifest.json?${BRAND_QUERY}" />`,
 ].join('\n')
 
-const CURRENT_ARCHITECTURE = `## Qué hace Archic Lab\n\nArchic es la marca principal, organizada en dos divisiones:\n\n- **Archic Studio**: servicios de diseño, desarrollo web y software a medida para empresas. Incluye Presence (web y captación), Control (gestión y operaciones) y Business (integraciones y automatización). https://archic.es/studio/\n- **Archic Lab**: investigación, experimentación y productos digitales propios. Weather es su primer producto publicado. https://archic.es/lab/\n\nWeather no define la actividad global de Archic.`
+const CURRENT_ARCHITECTURE = `## Qué hace Archic Lab\n\n- **Archic Local AI Lab**: un centro abierto de herramientas prácticas, directorio de proyectos, guía de inicio y exportación de fichas de benchmark. Las estimaciones de memoria no garantizan compatibilidad ni rendimiento; las fichas son autodeclaradas. https://archic.es/\n- **Archic Studio**: servicios de diseño, desarrollo web y software a medida para empresas. Incluye Presence, Control y Business. https://archic.es/studio/\n- **Archic Lab**: investigación y productos digitales propios, incluidos Midas y Weather. https://archic.es/lab/`
 
 function walk(dir: string, out: string[] = []) {
   for (const name of readdirSync(dir)) {

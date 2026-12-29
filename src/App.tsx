@@ -1,10 +1,9 @@
 import { Suspense, lazy, useEffect, useRef } from 'react'
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
-import ArchicHome from './pages/ArchicHome'
+const ArchicHome = lazy(() => import('./pages/ArchicHome'))
 import SiteRouteSeo from './components/SiteRouteSeo'
 import SiteErrorBoundary from './components/SiteErrorBoundary'
-/* Secondary routes are split out of the main bundle: they are rarely the
-   landing page, so keeping them out of the critical path helps LCP. */
+/* Separate route chapters keep unrelated UI and styles out of the shared app shell. */
 const ArchicSitePage = lazy(() => import('./pages/ArchicSitePage'))
 const LabIndex = lazy(() => import('./pages/LabIndex'))
 const LabWeather = lazy(() => import('./pages/LabWeather'))

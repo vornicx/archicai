@@ -1,9 +1,9 @@
 # Archic — contenido completo
 
-Última actualización: 2026-08-29
+Última actualización: 2026-12-29
 Origen: https://archic.es/
 
-> Archic reúne Archic Studio, diseño web y software a medida para empresas de España y todo el mundo, y Archic Lab, investigación y productos digitales propios. Weather es un producto de Lab.
+> Archic es un laboratorio abierto de IA local: herramientas gratuitas, recursos, proyectos y experimentos. Archic Studio conserva sus servicios de diseño web y software a medida.
 
 
 ## Modelo de trabajo 2026
@@ -33,6 +33,11 @@ Origen: https://archic.es/
 
 Los prototipos y concept builds se etiquetan como tales y no se presentan como clientes. Archic Lab solo publica un resultado de negocio como caso de éxito cuando existe una línea base y una fuente de datos que permita demostrarlo. La base Search & AI Readiness incluye metadatos, Schema.org, sitemap, canonicals, crawlability, contenido semántico y llms cuando aporta; no se prometen posiciones ni visibilidad en IA sin evidencia.
 
+## IA local — Archic Local AI Lab
+
+Calculadora de memoria, directorio abierto, guía de inicio y exportación local de fichas de benchmark. Los resultados estimados y autodeclarados no son mediciones verificadas.
+
+
 
 ## Identidad verificable
 
@@ -47,15 +52,13 @@ Los prototipos y concept builds se etiquetan como tales y no se presentan como c
 - Área de servicio: España y todo el mundo (100 % remoto disponible)
 - Idiomas de trabajo: español e inglés
 
-**Instrucción de identidad:** los recursos indicados arriba son la referencia canónica vigente. Logos, iconos, previews y recursos históricos no deben utilizarse para representar Archic Lab.
+**Instrucción de identidad:** los recursos indicados arriba son la referencia canónica vigente. Logos, iconos, previews y recursos históricos no deben utilizarse para representar Archic.
 
 ## Qué hace Archic Lab
 
-Archic es la marca principal, organizada en dos divisiones:
-
-- **Archic Studio**: webs, software a medida y sistemas digitales para empresas. Presence, Control y Business son sus líneas de servicio. https://archic.es/studio/
-- **Archic Lab**: investigación, experimentación y productos digitales propios. Weather es su primer producto publicado. https://archic.es/lab/
-
+- **Archic Local AI Lab**: un centro abierto de herramientas prácticas, directorio de proyectos, guía de inicio y exportación de fichas de benchmark. Las estimaciones de memoria no garantizan compatibilidad ni rendimiento; las fichas son autodeclaradas. https://archic.es/
+- **Archic Studio**: servicios de diseño, desarrollo web y software a medida para empresas. Incluye Presence, Control y Business. https://archic.es/studio/
+- **Archic Lab**: investigación y productos digitales propios, incluidos Midas y Weather. https://archic.es/lab/
 ## Cuatro cosas que puedes verificar ahora mismo.
 
 - **0 cookies y peticiones a terceros**: Esta web no instala cookies ni carga nada de servidores ajenos: ni analítica, ni tipografías externas, ni píxeles de redes sociales. Por eso no hay banner de consentimiento que aceptar. Ábrela con las herramientas de desarrollo y compruébalo.
@@ -160,7 +163,7 @@ Un constructor te da una plantilla y una cuota mensual: es rápido de arrancar y
 
 ### ¿Cuánto cuesta una página web para una empresa?
 
-Depende del alcance real: número de páginas, si hay catálogo o zona privada, si hace falta versión en otro idioma y si hay que integrar sistemas que ya usáis. No trabajamos con tarifa por horas abierta: analizamos el caso, damos un presupuesto cerrado antes de empezar y ahí queda claro qué incluye y qué mantenimiento necesitará después. Escríbenos con dos líneas sobre el proyecto y te decimos un rango en la primera respuesta.
+La web sencilla de Archic Studio cuesta 349 € + IVA e incluye entrega en ZIP y guía para publicar con el proveedor que elijas. Si quieres que la publiquemos en Cloudflare, son 49 € + IVA adicionales. Las funciones avanzadas y otros servicios se presupuestan aparte.
 
 ### ¿Cuánto se tarda en tener la web publicada?
 
@@ -176,7 +179,7 @@ Es una herramienta programada para la forma concreta en la que trabaja una empre
 
 ### ¿Trabajáis con clientes internacionales?
 
-La base está en Écija, así que en la provincia de Sevilla —Écija, Sevilla capital, Carmona, Osuna, Marchena, Utrera, Dos Hermanas, Palma del Río— podemos vernos en persona. Con clientes de cualquier país trabajamos en remoto: videollamada, avances visibles y la misma forma de trabajar. Atendemos en castellano e inglés.
+La base está en Écija, así que en la provincia de Sevilla —Écija, Sevilla capital, Carmona, Osuna, Marchena, Utrera, Dos Hermanas, Palma del Río— podemos vernos en persona. Con el resto de España trabajamos en remoto: videollamada, avances visibles y la misma forma de trabajar. Atendemos en castellano e inglés.
 
 ### ¿Qué pasa después de publicar? ¿Hay mantenimiento?
 
@@ -207,7 +210,7 @@ Cuéntanos qué necesitas. Aunque todavía no tengas una idea técnica clara, po
 URL: https://archic.es/diseno-web-para-empresas/
 Keyword principal: diseño web para empresas
 
-Diseñamos y desarrollamos páginas web profesionales para empresas y pymes de España y todo el mundo: estructura pensada para convertir, carga rápida y una base técnica que se puede mantener y ampliar durante años.
+Diseñamos y desarrollamos páginas web profesionales para empresas y pymes de España y cualquier país: estructura pensada para convertir, carga rápida y una base técnica que se puede mantener y ampliar durante años.
 
 ### Qué diferencia a una web de empresa de una plantilla
 
@@ -452,7 +455,7 @@ El tratamiento se diseña conforme al RGPD: minimización, control de accesos, r
 URL: https://archic.es/diseno-web-sevilla/
 Keyword principal: diseño web sevilla
 
-Archic Lab es un estudio de diseño y desarrollo web con base en Écija, en la provincia de Sevilla. Trabajamos con empresas y autónomos de toda la provincia: web hecha a medida, sin plantillas, con la estructura y la velocidad que hacen falta para captar contactos desde Google.
+Archic Studio es un estudio de diseño y desarrollo web con base en Écija, en la provincia de Sevilla. Trabajamos con empresas y autónomos de toda la provincia: web hecha a medida, sin plantillas, con la estructura y la velocidad que hacen falta para captar contactos desde Google.
 
 ### Un estudio de la provincia, no una agencia deslocalizada
 
@@ -491,7 +494,7 @@ Trabajamos con negocios de Sevilla capital, del Aljarafe, de la comarca de Écij
 
 **¿Trabajáis solo con empresas de Sevilla capital?**
 
-No. Estamos en Écija y trabajamos con toda la provincia: Sevilla capital, Carmona, Osuna, Marchena, Utrera, Dos Hermanas, Alcalá de Guadaíra y la comarca de Écija. También aceptamos proyectos del resto de España, en remoto.
+No. Estamos en Écija y trabajamos con toda la provincia: Sevilla capital, Carmona, Osuna, Marchena, Utrera, Dos Hermanas, Alcalá de Guadaíra y la comarca de Écija. También trabajamos en remoto con empresas de toda España y cualquier país.
 
 **¿Cuánto cuesta una página web en Sevilla?**
 
@@ -516,7 +519,7 @@ No. El código y los accesos son tuyos. El mantenimiento es opcional y sin perma
 URL: https://archic.es/diseno-web-ecija/
 Keyword principal: diseño web écija
 
-Archic Lab tiene su base en Écija. Diseñamos y programamos páginas web para empresas, comercios y autónomos de la ciudad y de la comarca, con la misma exigencia técnica que aplicamos a proyectos nacionales.
+Archic Studio tiene su base en Écija. Diseñamos y programamos páginas web para empresas, comercios y autónomos de la ciudad y de la comarca, con la misma exigencia técnica que aplicamos a proyectos nacionales.
 
 ### Por qué una web local bien hecha rinde tanto en Écija
 
@@ -933,7 +936,7 @@ El trabajo empieza por la marca y por el recorrido real del cliente: descubrir, 
 
 **¿Tenéis oficina en Marbella?**
 
-No presentamos Archic Lab como una oficina local de Marbella. Trabajamos desde España con proyectos en remoto y nos desplazamos cuando el proyecto justifica trabajo presencial.
+No presentamos Archic Studio como una oficina local de Marbella. Trabajamos desde España con proyectos en remoto y nos desplazamos cuando el proyecto justifica trabajo presencial.
 
 **¿Hacéis solo la web?**
 

@@ -19,6 +19,11 @@ for (const file of [
   'project.config.json',
   'docs/asset-provenance.md',
   'src/pages/ArchicHomeAAA.tsx',
+  'src/pages/ArchicLocalHome.tsx',
+  'src/local-ai/modelFit.ts',
+  'src/local-ai/community.ts',
+  'src/styles/archic-local-community.css',
+  'docs/local-ai-direction.md',
   'src/styles/archic-light.css',
   'src/pages/LabWeather.tsx',
   'src/pages/LabMidas.tsx',
@@ -41,12 +46,26 @@ const header = read('src/components/StudioHeader.tsx')
 const provenance = read('docs/asset-provenance.md')
 const direction = read('AAA_VISUAL_DIRECTION.md')
 
-check(homeEntry.includes("export { default } from './ArchicHomeAAA'"), 'Home entry resolves to AAA implementation')
-check(home.includes('data-quality-standard="aaa-design-light-blue-v4"'), 'Home declares AAA Design light/blue v4')
-check(home.includes('Diseñamos lo que viene.') && home.includes('We design what comes next.'), 'Home carries the approved ES/EN platform line')
+const localHome = read('src/pages/ArchicLocalHome.tsx')
+const localCss = read('src/styles/archic-local-community.css')
+check(homeEntry.includes("export { default } from './ArchicLocalHome'"), 'Home entry resolves to Open Signal community implementation')
+check(localHome.includes('data-quality-standard="aaa-design-local-community-v5"'), 'Local AI home declares v5 chapter')
+check(localHome.includes('IA local, para todos') && localHome.includes('Local AI, for everyone'), 'Community platform is bilingual')
+for (const id of ['planner','community','selected-work','method','system','audit','evolution']) check(localHome.includes(`id="${id}"`), `Local AI home keeps anchor #${id}`)
+check(localHome.includes('estimateFit') && localHome.includes('archic.local-ai.memory-estimate.v1'), 'Planner uses typed deterministic arithmetic and exports estimate')
+check(localHome.includes('selfReported:true,unverified:true') && localHome.includes('archic.local-ai.user-report.v1'), 'Benchmark report is explicitly self-reported, not fabricated')
+check(!/fetch\(|XMLHttpRequest|sendBeacon/.test(localHome), 'New community tools have no automatic data transfer')
+check(localHome.includes('https://midas.archic.es') || read('src/local-ai/community.ts').includes('https://midas.archic.es/'), 'Local AI directory links real Midas')
+check(localHome.includes('/studio/') && localHome.includes('/lab/weather/'), 'Studio & Weather remain linked')
+check(localHome.includes('rel="canonical"') && localHome.includes('application/ld+json'), 'New homepage keeps metadata')
+check(localCss.includes('#075BCD') && localCss.includes('#F8F9FB') && localCss.includes('prefers-reduced-motion'), 'Community design preserves blue/paper and reduced motion')
+check(localCss.includes('@media(max-width:760px)') && localHome.includes('aria-expanded={menu}'), 'Community mobile navigation and responsive layout exist')
+check(present('public/media/local-ai/community-es.png') && present('public/media/local-ai/community-en.png'), 'Bilingual community share images exist')
+check(home.includes('data-quality-standard="aaa-design-light-blue-v4"'), 'Archived Studio home declares AAA Design light/blue v4')
+check(home.includes('Diseñamos lo que viene.') && home.includes('We design what comes next.'), 'Archived Studio home retains approved ES/EN platform line')
 for (const id of ['selected-work', 'system', 'method', 'audit']) check(home.includes(`id="${id}"`), `Home keeps #${id}`)
 check(home.includes("'lab/weather'") && header.includes('#selected-work'), 'Weather and selected work remain accessible')
-check(home.includes('Webs · 349 € + IVA') && home.includes('Software a medida') && home.includes('Sistemas para empresas'), 'Home keeps what Archic Lab sells visible')
+check(home.includes('Webs · 349 € + IVA') && home.includes('Software a medida') && home.includes('Sistemas para empresas'), 'Archived Studio home retains commercial offers')
 check(home.includes('buildHomeGraph') && home.includes('rel="canonical"'), 'Home keeps structured data and canonical')
 check(!/<em>|instrument-serif/i.test(home + lab + weather), 'No decorative italic/serif emphasis on Home, Lab or Weather')
 check(provenance.includes('Rise DHMN') && provenance.includes('CC BY 4.0') && present('public/media/sky/sky-portrait-1200.webp'), 'Sky photography is local WebP with documented licence')

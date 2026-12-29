@@ -48,7 +48,7 @@ for (const relative of core) {
     ['robots', /<meta[^>]+name="robots"[^>]+content="index, follow(?:,|\")/i],
     ['manifest', new RegExp(`<link[^>]+rel="manifest"[^>]+href="/manifest\\.json\\?v=${escapedBrandVersion}"`, 'i')],
     ['canonical brand symbol', /<link[^>]+rel="icon"[^>]+href="\/brand\/archic-symbol-2026\.svg"[^>]+image\/svg\+xml/i],
-    ['Open Graph image', new RegExp(`<meta[^>]+property="og:image"[^>]+content="https://archic\\.es/og-image(?:-en)?\\.png\\?v=${escapedBrandVersion}"`, 'i')],
+    ['Open Graph image', (relative === 'index.html' || relative === 'en/index.html') ? /<meta[^>]+property="og:image"[^>]+content="https:\/\/archic\.es\/media\/local-ai\/community-(es|en)\.png"/i : new RegExp(`<meta[^>]+property="og:image"[^>]+content="https://archic\\.es/og-image(?:-en)?\\.png\\?v=${escapedBrandVersion}"`, 'i')],
     ['JSON-LD', /<script[^>]+application\/ld\+json[^>]*>[\s\S]+?<\/script>/i],
   ] as const
 
@@ -62,6 +62,7 @@ for (const relative of core) {
   if (html.includes('/og-image.jpg')) errors.push(`${relative}: legacy social preview URL remains`)
   if (html.includes('/site.webmanifest')) errors.push(`${relative}: legacy manifest reference`)
   if (relative === 'index.html' || relative === 'en/index.html') {
+    if (!html.includes('Local AI') && !html.includes('IA local')) errors.push(`${relative}: missing local AI positioning`)
     if (html.includes('#localbusiness') || html.includes('openingHoursSpecification')) {
       errors.push(`${relative}: unverified LocalBusiness data in homepage schema`)
     }
