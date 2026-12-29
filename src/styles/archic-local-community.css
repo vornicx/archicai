@@ -183,3 +183,35 @@
 /* Frame the gesture, not the duplicated wordmark in the original banner. */
 .alc-feature-art img{height:clamp(124px,12.4vw,190px);object-fit:cover;object-position:center top}
 @media(max-width:760px){.alc-feature-art img{height:clamp(75px,24vw,150px)}}
+
+/* OPEN INDEX / editorial cover. The directory is the product, not a second destination. */
+.alc-root{background:#f5f4ed}
+.alc-header{background:#f5f4edf7}
+.alc-cover.alc-hero{position:relative;display:flex;isolation:isolate;overflow:hidden;min-height:510px;margin-top:24px;padding:0;gap:0;align-items:stretch;background:#12243e;color:#f8f6ef}
+.alc-cover .alc-hero-copy{position:relative;z-index:2;max-width:65%;width:680px;padding:40px 42px;justify-content:center;align-items:flex-start}
+.alc-cover .alc-edition{color:#c1d9ff;border-bottom:1px solid #ffffff38;width:100%;max-width:530px;font-size:10px;letter-spacing:.13em}
+.alc-cover h1{font-size:clamp(62px,7vw,100px);font-weight:550;letter-spacing:-.06em;line-height:.92;color:#fff;margin-top:24px}
+.alc-cover .alc-hero-copy>p{color:#e0e5ec;max-width:455px;font-size:17px;margin-top:21px;line-height:1.55}
+.alc-cover .alc-editorial-image{z-index:-1;position:absolute;inset:0 0 0 auto;width:65%;min-height:0;background:#12243e;aspect-ratio:auto}
+.alc-cover .alc-editorial-image>img{object-position:center 49%;filter:saturate(.64) contrast(1.02)}
+.alc-cover .alc-editorial-image:after{background:linear-gradient(90deg,#12243e 0%,#12243e91 25%,#12243e14 55%,#0b172b18 100%),linear-gradient(0deg,#101c3092,transparent 24%)}
+.alc-cover .alc-photo-mark{top:22px;left:auto;right:22px;background:#f0eddd;color:#14253f;padding:11px 13px}
+.alc-cover .alc-photo-mark>span:last-child{border-color:#14253f45}
+.alc-cover .alc-visual-caption{justify-content:flex-end;text-align:right;font-size:9px;padding:18px 22px;gap:13px}
+.alc-cover .alc-visual-caption>span{max-width:180px}
+.alc-cover-search{width:min(100%,520px);display:grid;gap:6px;margin-top:21px;min-width:0}
+.alc-cover-search-label{font:500 10px 'IBM Plex Mono',monospace;color:#d0daeb;letter-spacing:.07em}
+.alc-cover-search>div{display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:52px;background:#fff;box-shadow:0 5px 35px #06142642;overflow:hidden}
+.alc-cover-search input{font-size:14px;min-width:0;width:100%;border:0;background:#fff;color:#182234;padding:12px 14px;outline-offset:-3px}
+.alc-cover-search button{padding:10px 20px;background:#075BCD;border:0;color:#fff;cursor:pointer;font-size:13px;font-weight:600;display:flex;align-items:center;gap:15px}
+.alc-cover-search button:hover{background:#064aab}
+.alc-cover-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:15px}
+.alc-cover-links a{font-size:12px;color:#e5edfc;text-decoration:underline;text-underline-offset:4px}
+.alc-cover .alc-hero-foot{display:none}
+.alc-cover-index{margin-top:0;border-bottom:1px solid #d5d9db;padding:15px 0;display:grid;grid-template-columns:.6fr 1fr auto;align-items:center;gap:15px;color:#556171;font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.055em}
+.alc-cover-index>span:first-child{color:#075bcd}
+.alc-cover-index a{color:#075bcd;text-align:right}
+@media(min-width:1450px){.alc-cover.alc-hero{min-height:565px}}
+@media(max-width:1040px){.alc-cover .alc-hero-copy{padding:29px;max-width:70%}.alc-cover.alc-hero{min-height:480px}.alc-cover h1{font-size:clamp(58px,8.2vw,86px)}.alc-cover .alc-hero-copy>p{font-size:16px}}
+@media(max-width:760px){.alc-cover.alc-hero{margin-top:14px;min-height:560px;align-items:flex-end}.alc-cover .alc-hero-copy{max-width:100%;width:100%;padding:22px;justify-content:flex-end}.alc-cover .alc-editorial-image{width:100%;aspect-ratio:auto;min-height:0}.alc-cover .alc-editorial-image>img{object-position:55% 20%}.alc-cover .alc-editorial-image:after{background:linear-gradient(0deg,#12243e 12%,#12243eef 37%,#12243e88 56%,#12243e19 78%)}.alc-cover .alc-edition{font-size:8px;letter-spacing:.07em;border-bottom:0;padding:0;max-width:100%;justify-content:start;flex-wrap:wrap}.alc-cover h1{font-size:clamp(51px,12vw,73px);margin-top:13px;line-height:.96}.alc-cover .alc-hero-copy>p{font-size:15px;max-width:100%;margin-top:14px;line-height:1.45}.alc-cover .alc-photo-mark{top:12px;right:12px;padding:8px 10px}.alc-cover .alc-photo-mark>span:first-child{font-size:24px}.alc-cover .alc-photo-mark>span:last-child{font-size:7px}.alc-cover .alc-visual-caption{display:none}.alc-cover-search{margin-top:16px}.alc-cover-search>div{min-height:48px}.alc-cover-search input{font-size:12px;padding:9px}.alc-cover-search button{padding:9px 13px;gap:5px;font-size:12px}.alc-cover-links{gap:10px;margin-top:13px}.alc-cover-links a{font-size:11px}.alc-cover-index{grid-template-columns:1fr;gap:4px;padding-block:11px;font-size:9px}.alc-cover-index>a{text-align:left}}
+@media(max-width:365px){.alc-cover.alc-hero{min-height:540px}.alc-cover .alc-hero-copy{padding:16px}.alc-cover h1{font-size:47px}}

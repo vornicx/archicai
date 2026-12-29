@@ -20,3 +20,6 @@ The root site is now the laboratory, rather than a marketing site with a separat
 
 ### Independent local AI directory
 Archic's homepage now leads with a searchable bilingual directory of 31 curated resources, covering inference, models, hardware, building, training, privacy, evaluation, guides, and contribution. The NVIDIA-only filter points to official developer and RTX material without implying partnership, certification, or that every feature is offline. Privacy field guide distinguishes local execution from privacy guarantees; its checklist remains in page memory. The existing model memory estimator, open projects, benchmark protocol and result form remain functional. Sources are linked directly in the resource index. Initial reference review 2026-12-29.
+
+### Directory-first visual revision
+The editorial cover now frames the index itself as the product, with a direct search field connected to directory search and a full-bleed historical photograph. The previous narrow index sidebar is replaced by compact category controls and a legible editorial resource grid, with distinct entry guides for local inference, NVIDIA hardware and privacy. All earlier resource metadata, filters and functional tools are retained.

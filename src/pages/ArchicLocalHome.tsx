@@ -73,17 +73,19 @@ export default function ArchicLocalHome(){
   const title=es?'Archic — laboratorio abierto de IA local':'Archic — Open Local AI Laboratory'
   const description=es?'Directorio abierto de IA local: modelos, hardware, guías, privacidad, proyectos y experimentos reproducibles.':'Open local AI directory: models, hardware, guides, privacy, projects and reproducible experiments.'
   const url='https://archic.es'+home, og='https://archic.es/media/local-ai/community-'+lang+'.png'
-  const [menu,setMenu]=useState(false)
+  const [menu,setMenu]=useState(false),[directoryQuery,setDirectoryQuery]=useState(''),[searchRevision,setSearchRevision]=useState(0)
   return <div className="alc-root" data-quality-standard="aaa-design-local-community-v5">
     <Helmet htmlAttributes={{lang}}><title>{title}</title><meta name="description" content={description}/><meta name="theme-color" content="#F8F9FB"/><link rel="canonical" href={url}/><link rel="alternate" hrefLang="es" href="https://archic.es/"/><link rel="alternate" hrefLang="en" href="https://archic.es/en/"/><link rel="alternate" hrefLang="x-default" href="https://archic.es/"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={url}/><meta property="og:image" content={og}/><meta name="twitter:title" content={title}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={og}/><script type="application/ld+json">{JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':'https://archic.es/#organization',name:'Archic',url:'https://archic.es/',logo:'https://archic.es/brand/archic-symbol-2026.svg',description},{'@type':'WebSite','@id':'https://archic.es/#website',name:'Archic',url:'https://archic.es/',inLanguage:['es','en'],publisher:{'@id':'https://archic.es/#organization'}},{'@type':'WebPage',name:title,url,description,inLanguage:lang,isPartOf:{'@id':'https://archic.es/#website'}}]})}</script></Helmet>
     <header className="alc-header"><div className="alc-header-inner"><a href={home} className="alc-logo" aria-label="Archic"><img src="/brand/archic-symbol-2026.svg" width="38" height="38" alt=""/><span>archic<span>.</span></span></a><nav className="alc-desktop" aria-label={es?'Navegación principal':'Main navigation'}><a href="#selected-work">{es?'Directorio':'Directory'}</a><a href="#privacy-guide">{es?'Privacidad':'Privacy'}</a><a href="#experiments">{es?'Experimentos':'Experiments'}</a><a href="#planner">{es?'Herramientas':'Tools'}</a><a href="#community">{es?'Comunidad':'Community'}</a></nav><div className="alc-header-actions"><a href={es?'/en/':'/'} className="alc-lang" hrefLang={es?'en':'es'}>{es?'EN':'ES'}</a><a href={PROJECT_REPO} className="alc-header-gh">GitHub ↗︎</a><button type="button" className="alc-menu" aria-label={menu?(es?'Cerrar menú':'Close menu'):(es?'Abrir menú':'Open menu')} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?'✕':'☰'}</button></div></div>{menu&&<nav className="alc-mobile"><a href="#selected-work" onClick={()=>setMenu(false)}>{es?'Directorio':'Directory'}</a><a href="#privacy-guide" onClick={()=>setMenu(false)}>{es?'Privacidad':'Privacy'}</a><a href="#experiments" onClick={()=>setMenu(false)}>{es?'Experimentos':'Experiments'}</a><a href="#planner" onClick={()=>setMenu(false)}>{es?'Herramientas':'Tools'}</a><a href="#community" onClick={()=>setMenu(false)}>{es?'Comunidad':'Community'}</a><a href={lab}>{es?'Archivo de investigación':'Research archive'} ↗︎</a><a href={studio}>Studio ↗︎</a><a href={PROJECT_REPO}>GitHub ↗︎</a></nav>}</header>
     <main id="main-content" tabIndex={-1}>
-      <section className="alc-hero alc-container">
+      <section className="alc-hero alc-container alc-cover">
         <div className="alc-hero-copy">
           <div className="alc-edition"><span>ARCHIC / OPEN RESEARCH LAB</span><span>{es?'LABORATORIO ABIERTO':'OPEN LAB'}</span></div>
           <h1>{es?<>La IA vuelve<br/>a casa.</>:<>AI comes<br/>home.</>}</h1>
           <p>{es?'Un directorio abierto de modelos, herramientas y guías para construir IA local, proteger tus datos y compartir lo aprendido.':'An open directory of models, tools and guides to build local AI, protect your data, and share what you learn.'}</p>
-          <div className="alc-actions"><a className="alc-primary" href="#selected-work">{es?'Explora el directorio':'Explore the directory'} <span aria-hidden="true">→</span></a><a className="alc-text-link" href="#planner">{es?'Encuentra tu modelo':'Find your model'} ↗︎</a></div>
+          <form className="alc-cover-search" role="search" onSubmit={e=>{e.preventDefault();setSearchRevision(x=>x+1);document.getElementById('selected-work')?.scrollIntoView({block:'start'});}}>
+            <label htmlFor="archic-cover-query" className="alc-cover-search-label">{es?'¿Qué quieres explorar?':'What would you like to explore?'}</label><div><input id="archic-cover-query" type="search" value={directoryQuery} onChange={e=>setDirectoryQuery(e.target.value)} placeholder={es?'Modelos, RTX, privacidad…':'Models, RTX, privacy…'}/><button type="submit">{es?'Explorar':'Explore'} <span aria-hidden="true">→</span></button></div>
+          </form><div className="alc-cover-links"><a href="#selected-work">{es?'Ver todos los recursos':'See all resources'} ↗︎</a><a href="#planner">{es?'Calcula tu equipo':'Size your machine'} ↗︎</a></div>
           <div className="alc-hero-foot"><i/>{es?'Herramientas gratuitas · Sin cuenta':'Free tools · No account'}</div>
         </div>
         <figure className="alc-hero-visual alc-editorial-image">
@@ -92,14 +94,8 @@ export default function ArchicLocalHome(){
           <figcaption className="alc-visual-caption"><span>{es?'Lund, 1998 · Un momento en la historia digital':'Lund, 1998 · A moment in digital history'}</span><a href="https://commons.wikimedia.org/wiki/File:Woman_at_a_computer_intended_for_email.png">{es?'Archivo / fuente':'Archive / source'} ↗︎</a></figcaption>
         </figure>
       </section>
-      <section className="alc-entry alc-container" aria-label={es?'Empieza aquí':'Start here'}>
-        {[
-          ['01',es?'Explorar':'Explore',es?'Modelos, runtimes y recursos oficiales.':'Models, runtimes and official resources.','#selected-work'],
-          ['02',es?'Proteger':'Protect',es?'Comprueba el modo local y tus datos.':'Review local mode and your data.','#privacy-guide'],
-          ['03',es?'Compartir':'Share',es?'Mide, documenta y comparte tu experiencia.':'Measure, document and share your experience.','#community'],
-        ].map(([n,t,d,h])=><a href={h} key={n}><span className="alc-entry-no">{n} /</span><div><h2>{t}</h2><p>{d}</p></div><span className="alc-entry-arrow" aria-hidden="true">↗</span></a>)}
-      </section>
-      <ResourceDirectory lang={lang}/>
+      <div className="alc-cover-index alc-container"><span>ARCHIC / FIELD INDEX</span><span>{es?'31 recursos · 9 categorías · acceso sin cuenta':'31 resources · 9 categories · no account'}</span><a href="#privacy-guide">{es?'Principios de privacidad':'Privacy principles'} ↗︎</a></div>
+      <ResourceDirectory lang={lang} query={directoryQuery} setQuery={setDirectoryQuery} searchRevision={searchRevision}/>
       <PrivacyGuide lang={lang}/>
       <section className="alc-feature alc-container" aria-label={es?'Proyecto destacado':'Featured project'}>
         <div className="alc-feature-content"><span className="alc-feature-kicker">{es?'PROYECTO ABIERTO / 001':'OPEN PROJECT / 001'}</span><div className="alc-feature-title">Midas<span>.</span></div><p>{es?'Memoria local y control para tus agentes de IA.':'Local memory and control for your AI agents.'}</p><a href="https://midas.archic.es/" className="alc-feature-link">{es?'Conoce Midas':'Meet Midas'} →</a><a className="alc-feature-source" href="https://github.com/vornicx/Midas">Open source ↗︎</a></div>
