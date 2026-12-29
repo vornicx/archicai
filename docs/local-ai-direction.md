@@ -11,3 +11,6 @@ The selected world uses approved Archic blue #075BCD and Geist. Native vector sc
 
 ### Editorial revision — Personal Computing
 The working tools, guides, links and no-account model remain unchanged. The cover replaces the decorative circuit chip with a historical human-computer interaction photograph and an editorial grid. A set of three direct routes leads to Run, Build, and Share. Midas is featured with its actual brand artwork as a real local project. No invented user count, claims, or endorsements.
+
+### Open lab
+`/lab/` and `/en/lab/` now center open research. Confirmed project links (Midas and Recordline), the prior Weather experiment, and an interactive configurable llama.cpp benchmark protocol coexist. The protocol is a local JSON export plan, not a synthetic leaderboard or a claim that a benchmark ran. Results remain self-reported unless independently reproduced. Lab is promoted in the main navigation; Studio remains accessible as a separate activity.

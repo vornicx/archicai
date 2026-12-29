@@ -4,8 +4,8 @@ import { resolve } from 'node:path'
 // Static entrypoints for Vite's multi-page build, generated rather than hand-edited.
 const root = resolve(process.cwd())
 const pages = [
-  { lang: 'es', path: 'lab', slug: 'lab/', title: 'Archic Lab — productos e investigación', description: 'Archic Lab es la división de Archic dedicada a investigación y productos digitales propios. Sus productos incluyen Midas y Weather.' },
-  { lang: 'en', path: 'en/lab', slug: 'lab/', title: 'Archic Lab — products and research', description: 'Archic Lab is the Archic division dedicated to research and independent digital products. Its products include Midas and Weather.' },
+  { lang: 'es', path: 'lab', slug: 'lab/', title: 'Archic Lab — investigación y experimentos de IA local', description: 'Un laboratorio abierto para construir, estudiar y medir sistemas de IA local. Proyectos, protocolos y herramientas gratuitas.' },
+  { lang: 'en', path: 'en/lab', slug: 'lab/', title: 'Archic Lab — local AI research and experiments', description: 'An open lab to build, study and measure local AI systems. Projects, protocols and free tools.' },
   { lang: 'es', path: 'lab/weather', slug: 'lab/weather/', title: 'Archic Lab Weather — lluvia y previsión', description: 'Predicción meteorológica por ciudad, próximos días y litros por metro cuadrado, con fuentes transparentes. Weather es un producto de Archic Lab.' },
   { lang: 'en', path: 'en/lab/weather', slug: 'lab/weather/', title: 'Archic Lab Weather — rainfall and forecast', description: 'City forecasts, coming days and rainfall in millimetres, with transparent sources and timestamps. Weather is an Archic Lab product.' },
   { lang: 'es', path: 'lab/midas', slug: 'lab/midas/', title: 'Midas — memoria local para agentes de IA | Archic Lab', description: 'Memoria persistente de código abierto para agentes de IA. Local, trazable y sin llamadas a LLM durante la ingestión. Compatible con MCP.' },
