@@ -68,15 +68,15 @@ type SeoEntry = {
 
 export const HOME_SEO: Record<Lang, SeoEntry> = {
   es: {
-    title: 'Archic — IA local, para todos',
-    description: 'Un laboratorio abierto para aprender, ejecutar, medir y construir con IA local. Herramientas, modelos, guías y proyectos abiertos.',
-    ogAlt: 'Archic — IA local, para todos',
+    title: 'Archic — laboratorio abierto de IA local',
+    description: 'Investigamos y construimos IA local abierta. Proyectos, experimentos reproducibles y herramientas gratuitas.',
+    ogAlt: 'Archic — laboratorio abierto de IA local',
     schemaName: 'Archic',
   },
   en: {
-    title: 'Archic — Local AI, for everyone',
-    description: 'An open lab to learn, run, measure and build with local AI. Tools, models, guides and open projects.',
-    ogAlt: 'Archic — Local AI, for everyone',
+    title: 'Archic — Open Local AI Laboratory',
+    description: 'We research and build open local AI. Projects, reproducible experiments and free tools.',
+    ogAlt: 'Archic — Open Local AI Laboratory',
     schemaName: 'Archic',
   },
 }

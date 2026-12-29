@@ -14,3 +14,6 @@ The working tools, guides, links and no-account model remain unchanged. The cove
 
 ### Open lab
 `/lab/` and `/en/lab/` now center open research. Confirmed project links (Midas and Recordline), the prior Weather experiment, and an interactive configurable llama.cpp benchmark protocol coexist. The protocol is a local JSON export plan, not a synthetic leaderboard or a claim that a benchmark ran. Results remain self-reported unless independently reproduced. Lab is promoted in the main navigation; Studio remains accessible as a separate activity.
+
+### Archic itself is the lab
+The root site is now the laboratory, rather than a marketing site with a separate lab division. The root navigation and calls to action link to the actual research protocol, project ecosystem, local tools and community. The previous lab index remains accessible as a research archive, while Studio and contact are secondary footer links. The site's editorial cover remains intact.

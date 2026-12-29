@@ -68,3 +68,6 @@
 .research-art-rule{position:absolute;right:9%;bottom:22%;display:flex;align-items:center;gap:7px;color:#fff;font:10px 'IBM Plex Mono',monospace;text-shadow:0 2px 6px #000}
 .research-art-rule i{width:7px;height:7px;background:#1a75ef;box-shadow:0 0 0 4px #ffffff42;display:inline-block}
 .research-chart-foot>a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.alc-root:not(.research-root)>.alc-container.research-section{scroll-margin-top:78px}
+.alc-root:not(.research-root) #experiments{margin-top:42px}
+@media(max-width:760px){.alc-root:not(.research-root) #experiments{margin-top:26px;scroll-margin-top:62px}}
